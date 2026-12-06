@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3f0e8" />
+  <meta name="description" content="اِمپتی‌کپ؛ بازار ظرفیت‌های خالی تولید برای پیدا کردن شریک تولیدی مناسب." />
+  <title>اِمپتی‌کپ | بازار ظرفیت تولید</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="prototype-bar"><span class="prototype-dot"></span> نسخهٔ نمایشی — اطلاعات و تعاملات این صفحه نمونه هستند و سفارشی واقعی ثبت نمی‌شود.</div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="اِمپتی‌کپ، صفحهٔ اصلی">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-word">اِمپتی‌کپ<span class="brand-latin">EMPTYCAP</span></span>
+    </a>
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <button class="nav-link active" data-view="factories">ظرفیت‌های تولید</button>
+      <button class="nav-link" data-view="requests">درخواست‌های تولید</button>
+      <a class="nav-link" href="#how">روش کار</a>
+    </nav>
+    <div class="header-actions"><button class="text-button" id="supplierCta">برای تولیدکنندگان</button><button class="button button-dark button-small" id="requestCta">ثبت درخواست تولید <span>＋</span></button><button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> بازار ظرفیت‌های تولید ایران</div>
+        <h1>ظرفیت خالی دارید؟<br /><em>سفارش بعدی</em> همین‌جاست.</h1>
+        <p class="hero-lede">کارخانهٔ مناسب را پیدا کنید، یا درخواست تولیدتان را به چند تولیدکنندهٔ مرتبط بسپارید. از نمونهٔ اولیه تا سفارش‌های تیراژ بالا.</p>
+        <div class="hero-actions"><button class="button button-dark" data-scroll="marketplace">پیدا کردن تولیدکننده <span>←</span></button><button class="button button-light" id="heroRequest">درخواست قیمت بگیرید <span>↗</span></button></div>
+        <div class="hero-note"><span class="tiny-lock">⌑</span> اطلاعات تماس تا تأیید سفارش پنهان می‌ماند</div>
+      </div>
+      <div class="hero-art" aria-label="نقشهٔ شماتیک ظرفیت‌های تولید">
+        <div class="art-topline"><span>نقشهٔ توان تولید</span><span>ایران / ۱۴۰۵</span></div>
+        <div class="map-grid"></div>
+        <svg class="iran-map" viewBox="0 0 380 340" role="img" aria-label="نقشهٔ مفهومی ایران با چند نشانگر کارگاه">
+          <path d="M108 28 139 40 155 31 184 42 201 59 225 58 239 75 264 76 275 97 300 103 313 126 300 145 313 164 297 182 303 205 284 218 277 245 254 249 247 275 222 282 207 300 185 291 168 307 148 292 125 301 115 282 94 276 87 254 67 244 70 222 51 206 62 185 54 164 70 144 66 126 83 111 82 88 99 72 93 51Z" class="map-shape" />
+          <path d="M105 79 147 92 182 78 215 101 253 96M83 143 123 151 153 135 193 150 236 128 279 144M72 205 111 190 148 210 184 193 220 215 278 194M111 259 146 240 177 257 208 236 252 247" class="map-route" />
+          <circle cx="155" cy="135" r="7" class="map-pin pin-main"/><circle cx="155" cy="135" r="17" class="map-pulse"/><circle cx="236" cy="128" r="6" class="map-pin"/><circle cx="111" cy="190" r="6" class="map-pin"/><circle cx="208" cy="236" r="6" class="map-pin"/><circle cx="253" cy="96" r="5" class="map-pin"/><circle cx="146" cy="240" r="5" class="map-pin"/>
+          <text x="150" y="118" class="map-label">تهران</text><text x="231" y="112" class="map-label small">قزوین</text><text x="82" y="186" class="map-label small">اراک</text><text x="211" y="258" class="map-label small">اصفهان</text>
+        </svg>
+        <div class="map-card"><span class="map-card-icon">⌁</span><span><b>ظرفیت نزدیک شما</b><small>۸ کارگاه در دسترس · تهران و البرز</small></span><span class="map-card-arrow">↙</span></div>
+        <div class="art-caption"><span class="caption-square"></span> هر نقطه، یک امکان تازه برای تولید</div>
+      </div>
+      <div class="hero-index"><span>01</span><i></i><span>03</span></div>
+    </section>
+
+    <section class="metrics-strip" aria-label="نمای کلی نمونهٔ بازار">
+      <div class="metric-intro">بازار در یک نگاه <span>ـ داده‌های نمایشی</span></div>
+      <div class="metric"><b>۱۲۸</b><span>ظرفیت ثبت‌شده</span></div><div class="metric"><b>۳۶</b><span>کارگاه تأییدشده</span></div><div class="metric"><b>۹</b><span>صنعت فعال</span></div><div class="metric metric-last"><span class="metric-live"></span> به‌روزرسانی ظرفیت <b>هفتگی</b></div>
+    </section>
+
+    <section class="marketplace section-shell" id="marketplace">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> دفترچهٔ ظرفیت</div><h2>یک کارگاه، یک امکان تازه.</h2><p>توان تولیدی را که به کارتان می‌آید، از نزدیک بشناسید.</p></div>
+        <div class="heading-aside"><span class="heading-number">۱ ـ ۰۴</span><span>انتخاب بر اساس<br />توان واقعی تولید</span></div>
+      </div>
+      <div class="market-controls">
+        <div class="view-tabs" role="tablist" aria-label="انتخاب مسیر جستجو"><button class="view-tab active" role="tab" aria-selected="true" data-view="factories"><span>⌕</span> جستجوی تولیدکننده</button><button class="view-tab" role="tab" aria-selected="false" data-view="requests"><span>↗</span> درخواست‌های باز <b class="tab-count">۰۴</b></button></div>
+        <div class="filter-row" id="factoryFilters">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="نام، محصول یا فرایند تولید..." aria-label="جستجوی کارخانه" /><kbd>⌘ K</kbd></label>
+          <select id="industryFilter" aria-label="فیلتر صنعت"><option value="all">همهٔ صنایع</option><option value="packaging">بسته‌بندی</option><option value="polymer">پلاستیک و پلیمر</option><option value="metal">فلز و ماشین‌کاری</option><option value="textile">نساجی</option><option value="food">مواد غذایی</option></select>
+          <select id="locationFilter" aria-label="فیلتر موقعیت"><option value="all">همهٔ موقعیت‌ها</option><option value="تهران">تهران</option><option value="البرز">البرز</option><option value="قزوین">قزوین</option><option value="اصفهان">اصفهان</option></select>
+          <select id="minOrderFilter" aria-label="فیلتر حداقل سفارش"><option value="all">هر حداقل سفارشی</option><option value="small">تا ۱٬۰۰۰ عدد</option><option value="medium">تا ۱۰٬۰۰۰ عدد</option></select>
+        </div>
+      </div>
+      <div class="active-filter-line"><span id="resultsLabel">ظرفیت‌های پیشنهادی</span><span class="result-count" id="resultCount"></span><button id="clearFilters" class="clear-button">پاک‌کردن فیلترها ×</button></div>
+      <div class="factory-grid" id="factoryGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyFactories"><span>⌕</span><h3>ظرفیتی با این مشخصات پیدا نشد.</h3><p>فیلترها را تغییر دهید یا درخواست تولیدتان را ثبت کنید تا تولیدکنندگان مناسب پیشنهاد بگیرند.</p><button class="button button-outline" id="emptyRequest">ثبت درخواست تولید</button></div>
+      <div class="load-more-wrap"><button class="button button-outline" id="showAllFactories">دیدن همهٔ ظرفیت‌ها <span>↓</span></button><span class="load-more-note">نمونه‌ها برای آشنایی با شکل بازار نمایش داده شده‌اند.</span></div>
+    </section>
+
+    <section class="request-band section-shell hidden" id="requestBoard">
+      <div class="section-heading request-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> سفارش‌های در جستجو</div><h2>درخواست‌هایی که منتظر ظرفیت مناسب‌اند.</h2><p>جزئیات را ببینید و برای همکاری، پیشنهاد نمونه بفرستید.</p></div><button class="button button-dark" id="boardRequest">ثبت درخواست جدید <span>＋</span></button></div>
+      <div class="request-grid" id="requestGrid"></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-shell how-inner"><div class="how-intro"><div class="eyebrow"><span class="eyebrow-line"></span> همکاری شفاف‌تر</div><h2>از ظرفیت خالی<br />تا محصول آماده.</h2><p>مسیر ساده است؛ تصمیم نهایی همیشه بین خریدار و تولیدکننده گرفته می‌شود.</p><button class="text-link" id="howCta">شروع با یک درخواست <span>←</span></button></div>
+        <div class="steps"><article class="step"><span class="step-num">۰۱</span><div><h3>نیاز را تعریف کنید</h3><p>محصول، تیراژ، زمان تحویل و الزامات خود را بنویسید.</p></div><span class="step-mark">↙</span></article><article class="step"><span class="step-num">۰۲</span><div><h3>تولیدکننده را انتخاب کنید</h3><p>ظرفیت و امکانات را مقایسه کنید؛ یا منتظر پیشنهاد کارخانه‌ها بمانید.</p></div><span class="step-mark">↙</span></article><article class="step"><span class="step-num">۰۳</span><div><h3>جزئیات را نهایی کنید</h3><p>گفتگو، نمونه‌سازی و توافق تجاری با طرفین انجام می‌شود.</p></div><span class="step-mark">↙</span></article></div>
+      </div>
+    </section>
+
+    <section class="supplier-cta section-shell"><div class="supplier-stamp"><span>هر ساعت<br />ظرفیت مهم است</span><i>↗</i></div><div><div class="eyebrow"><span class="eyebrow-line"></span> برای تولیدکنندگان</div><h2>خط تولیدتان آمادهٔ سفارش بعدی است؟</h2><p>ظرفیت‌های آزاد، حداقل سفارش و توانمندی کارخانه را در یک نمایهٔ روشن معرفی کنید.</p></div><button class="button button-dark" id="supplierJoin">معرفی ظرفیت کارخانه <span>←</span></button></section>
+
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-word">اِمپتی‌کپ<span class="brand-latin">EMPTYCAP</span></span></a><span class="footer-note">وقتی ظرفیت خالی می‌ماند، فرصت هم از دست می‌رود.</span><span class="footer-copy">© ۱۴۰۴ ـ مفهوم اولیهٔ بازار تولید</span></footer>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="بستن پنجره">×</button><div id="modalContent"></div></section></div>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
