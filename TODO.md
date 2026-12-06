@@ -24,3 +24,9 @@
 - Serve the site from the initialized managed WebDev project, with an accurate `/manus-routes.json` route manifest before the development server starts.
 - Keep the application entirely frontend-only with no backend, database, login, payment processing or external message transmission.
 - Validate with diagnostics and HTTP requests; save the completed project as a checkpoint.
+
+
+## 6. First-class buyer-side order cards
+- Beside factory capacity cards, display buyer/project demand cards with an anonymized buyer type, product, requested quantity, target deadline, preferred region, and request status.
+- Include a concrete sample order for a 250 ml PP container with a requested 12,000-unit run, delivery within 30 days, and a prototype/seal-check requirement.
+- Let a factory open a buyer request and preview or submit a simulated quote; keep buyer contact identity private and use fictional data only.

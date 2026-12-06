@@ -61,7 +61,7 @@
         <div class="heading-aside"><span class="heading-number">۱ ـ ۰۴</span><span>انتخاب بر اساس<br />توان واقعی تولید</span></div>
       </div>
       <div class="market-controls">
-        <div class="view-tabs" role="tablist" aria-label="انتخاب مسیر جستجو"><button class="view-tab active" role="tab" aria-selected="true" data-view="factories"><span>⌕</span> جستجوی تولیدکننده</button><button class="view-tab" role="tab" aria-selected="false" data-view="requests"><span>↗</span> درخواست‌های باز <b class="tab-count">۰۴</b></button></div>
+        <div class="view-tabs" role="tablist" aria-label="انتخاب مسیر جستجو"><button class="view-tab active" role="tab" aria-selected="true" data-view="factories"><span>⌕</span> جستجوی تولیدکننده</button><button class="view-tab" role="tab" aria-selected="false" data-view="requests"><span>↗</span> درخواست‌های باز <b class="tab-count">۰۷</b></button></div>
         <div class="filter-row" id="factoryFilters">
           <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="نام، محصول یا فرایند تولید..." aria-label="جستجوی کارخانه" /><kbd>⌘ K</kbd></label>
           <select id="industryFilter" aria-label="فیلتر صنعت"><option value="all">همهٔ صنایع</option><option value="packaging">بسته‌بندی</option><option value="polymer">پلاستیک و پلیمر</option><option value="metal">فلز و ماشین‌کاری</option><option value="textile">نساجی</option><option value="food">مواد غذایی</option></select>
@@ -73,6 +73,15 @@
       <div class="factory-grid" id="factoryGrid" aria-live="polite"></div>
       <div class="empty-state hidden" id="emptyFactories"><span>⌕</span><h3>ظرفیتی با این مشخصات پیدا نشد.</h3><p>فیلترها را تغییر دهید یا درخواست تولیدتان را ثبت کنید تا تولیدکنندگان مناسب پیشنهاد بگیرند.</p><button class="button button-outline" id="emptyRequest">ثبت درخواست تولید</button></div>
       <div class="load-more-wrap"><button class="button button-outline" id="showAllFactories">دیدن همهٔ ظرفیت‌ها <span>↓</span></button><span class="load-more-note">نمونه‌ها برای آشنایی با شکل بازار نمایش داده شده‌اند.</span></div>
+    </section>
+
+    <section class="buyer-market section-shell" id="buyerMarket">
+      <div class="section-heading buyer-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> سمت دیگر بازار · نیازهای تولید</div><h2>هر سفارش، یک فرصت برای کارخانه.</h2><p>خریداران هم محصول، تیراژ و زمان موردنیازشان را به‌شکل کارت منتشر می‌کنند.</p></div>
+        <div class="buyer-heading-note"><span class="buyer-signal"></span><span>درخواست‌های نمونه<br />اطلاعات خریدار محافظت‌شده</span></div>
+      </div>
+      <div class="buyer-grid" id="buyerGrid" aria-live="polite"></div>
+      <div class="buyer-more"><span>کارخانه‌ها می‌توانند جزئیات را ببینند و پیشنهاد تولید بفرستند.</span><button class="button button-outline" id="buyerSeeAll">دیدن همهٔ درخواست‌ها <span>←</span></button></div>
     </section>
 
     <section class="request-band section-shell hidden" id="requestBoard">
@@ -89,7 +98,7 @@
     <section class="supplier-cta section-shell"><div class="supplier-stamp"><span>هر ساعت<br />ظرفیت مهم است</span><i>↗</i></div><div><div class="eyebrow"><span class="eyebrow-line"></span> برای تولیدکنندگان</div><h2>خط تولیدتان آمادهٔ سفارش بعدی است؟</h2><p>ظرفیت‌های آزاد، حداقل سفارش و توانمندی کارخانه را در یک نمایهٔ روشن معرفی کنید.</p></div><button class="button button-dark" id="supplierJoin">معرفی ظرفیت کارخانه <span>←</span></button></section>
 
   </main>
-  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-word">اِمپتی‌کپ<span class="brand-latin">EMPTYCAP</span></span></a><span class="footer-note">وقتی ظرفیت خالی می‌ماند، فرصت هم از دست می‌رود.</span><span class="footer-copy">© ۱۴۰۴ ـ مفهوم اولیهٔ بازار تولید</span></footer>
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-word">اِمپتی‌کپ<span class="brand-latin">EMPTYCAP</span></span></a><span class="footer-note">وقتی ظرفیت خالی می‌ماند، فرصت هم از دست می‌رود.</span><span class="footer-copy">© ۱۴۰۵ ـ مفهوم اولیهٔ بازار تولید</span></footer>
 
   <div class="modal-backdrop hidden" id="modalBackdrop" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="بستن پنجره">×</button><div id="modalContent"></div></section></div>
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
