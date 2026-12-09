@@ -97,7 +97,6 @@ function loginInfo() {
     <h2 id="modalTitle">ورود به فضای کاری</h2>
     <p class="modal-lede">برای دیدن پنل هر نقش، حساب نمایشی را انتخاب کنید. این ورود فقط در همین مرورگر شبیه‌سازی می‌شود.</p>
     <div class="login-demo-warning"><b>اطلاعات ورود نمایشی</b><span>این نام‌های کاربری و گذرواژه‌ها در کد صفحه قابل مشاهده‌اند؛ از آن‌ها یا گذرواژهٔ مشابه برای هیچ حساب واقعی استفاده نکنید.</span></div>
-    <div class="demo-account-grid">${accountCards}</div>
     <form id="demoLoginForm" class="demo-login-form">
       <div class="form-grid">
         <div class="field"><label for="demoUser">نام کاربری</label><input id="demoUser" name="username" autocomplete="off" required /></div>
@@ -106,6 +105,8 @@ function loginInfo() {
       <p class="login-error hidden" id="demoLoginError" role="alert"></p>
       <div class="modal-actions"><button class="button button-dark" type="submit">ورود به پنل <span>←</span></button></div>
     </form>
+    <h3 class="demo-credentials-title">حساب‌های دمو — نام کاربری و گذرواژه</h3>
+    <div class="demo-account-grid">${accountCards}</div>
     <p class="login-footnote">نسخهٔ نمایشی بدون backend است؛ هیچ اطلاعاتی به سرور فرستاده یا ذخیره نمی‌شود.</p>`;
   openModal();
 
