@@ -17,31 +17,47 @@ const accounts = [
   { role: 'admin', title: 'مدیر پلتفرم', user: 'admin@joorchin.demo', password: 'JoorchinAdmin1405!' },
 ];
 
+const navIcons = {
+  overview: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>',
+  search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>',
+  orders: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h11M4 12h8M4 18h6"/><path d="m15 15 5 5m0-5-5 5"/></svg>',
+  capacity: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l4 2V6l5 3V4h7v16z"/><path d="M8 14h2m3 0h2m-7 4h2m3 0h2"/></svg>',
+  profile: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.8-3.3 3.3-5 7.5-5s6.7 1.7 7.5 5"/></svg>',
+  requests: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a2 2 0 0 1 2 2v14H5V6a2 2 0 0 1 2-2Z"/><path d="M9 4.5V3h6v1.5M8 10h8M8 14h8M8 18h5"/></svg>',
+  offers: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/><path d="M5 8v11h11"/></svg>',
+  logistics: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="17.5" cy="19" r="1.5"/></svg>',
+  inventory: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 8v9l9 5 9-5V8M12 13v9"/></svg>',
+  support: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H9l-5 4z"/><path d="M8 9h8M8 13h5"/></svg>',
+  factories: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l6 3V8l6 4V5h6v16z"/><path d="M7 17h2m3 0h2m3 0h2"/></svg>',
+  reports: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/><path d="m15 3 4 4"/></svg>',
+  security: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.3 8-8 10-4.7-2-8-5-8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+};
+
 const roles = {
   factory: {
     name: 'کارگاه آریا تجهیز', userName: 'سارا محمدی', roleName: 'مدیر کارخانه', avatar: 'س',
-    nav: [['overview', 'نمای کلی', '◫'], ['opportunities', 'درخواست‌های تولید', '⌕'], ['orders', 'سفارش‌های فعال', '↗'], ['capacity', 'ظرفیت و ماشین‌آلات', '▦'], ['settings', 'نمایهٔ کارخانه', '◇']],
+    nav: [['overview', 'نمای کلی', 'overview'], ['opportunities', 'درخواست‌های تولید', 'search'], ['orders', 'سفارش‌های فعال', 'orders'], ['capacity', 'ظرفیت و ماشین‌آلات', 'capacity'], ['settings', 'نمایهٔ کارخانه', 'profile']],
     metrics: [['ظرفیت آزاد', '۲۴٪', 'از ظرفیت ماهانه', '↑ ۴٪'], ['درخواست تازه', '۰۶', 'نیازمند بررسی', '۳ جدید'], ['پیشنهاد ارسال‌شده', '۱۲', 'در ۳۰ روز گذشته', '↑ ۲ مورد'], ['سفارش فعال', '۰۳', 'در جریان تولید', '۱ موعد نزدیک']],
     emphasis: 'دو درخواست پزشکی با ماشین‌آلات شما هم‌خوانی بالایی دارند.',
     tasks: [['پاسخ به درخواست تولید', 'سنجشگر پزشکی · ۲۴٬۰۰۰ قطعه', 'امروز'], ['به‌روزرسانی ظرفیت دستگاه تزریق', 'آخرین ثبت: ۱۸ روز پیش', 'نیازمند اقدام'], ['ارسال وضعیت نمونه', 'سفارش JC-204 · منتظر بررسی خریدار', 'فردا']],
   },
   buyer: {
     name: 'پارس زیست‌پژوه', userName: 'نیلوفر رضایی', roleName: 'خریدار و صاحب برند', avatar: 'ن',
-    nav: [['overview', 'نمای کلی', '◫'], ['requests', 'درخواست‌های من', '⌕'], ['offers', 'پیشنهادهای دریافتی', '↗'], ['orders', 'سفارش‌ها و نمونه‌ها', '▦'], ['settings', 'حساب کاربری', '◇']],
+    nav: [['overview', 'نمای کلی', 'overview'], ['requests', 'درخواست‌های من', 'requests'], ['offers', 'پیشنهادهای دریافتی', 'offers'], ['orders', 'سفارش‌ها و نمونه‌ها', 'orders'], ['settings', 'حساب کاربری', 'profile']],
     metrics: [['درخواست باز', '۰۴', 'در حال دریافت پیشنهاد', '۱ مورد تازه'], ['پیشنهاد دریافتی', '۰۹', 'از تولیدکنندگان', '۳ برای مقایسه'], ['سفارش فعال', '۰۲', 'نمونه و تولید', '۱ تحویل نزدیک'], ['نمونه در بررسی', '۰۱', 'نیازمند تأیید', 'تا ۲ روز']],
     emphasis: 'سه پیشنهاد تازه برای تولید محفظهٔ تشخیصی دریافت شده است.',
     tasks: [['مقایسهٔ پیشنهادها', 'محفظهٔ دستگاه تشخیصی · ۳ پیشنهاد', 'امروز'], ['بازبینی نمونه', 'قطعهٔ پلیمری · سفارش JC-204', 'در انتظار'], ['تکمیل مشخصات درخواست', 'بسته‌بندی دارویی · افزودن بازهٔ تحویل', 'نیازمند اقدام']],
   },
   coordinator: {
     name: 'میز عملیات جورچین', userName: 'فرید موسوی', roleName: 'هماهنگ‌کنندهٔ سفارش', avatar: 'ف',
-    nav: [['overview', 'نمای عملیات', '◫'], ['orders', 'جریان سفارش‌ها', '↗'], ['logistics', 'هماهنگی تحویل', '⌖'], ['inventory', 'کالای در انبار', '▦'], ['support', 'موارد پیگیری', '◇']],
+    nav: [['overview', 'نمای عملیات', 'overview'], ['orders', 'جریان سفارش‌ها', 'orders'], ['logistics', 'هماهنگی تحویل', 'logistics'], ['inventory', 'کالای در انبار', 'inventory'], ['support', 'موارد پیگیری', 'support']],
     metrics: [['سفارش‌های فعال', '۱۸', 'در تمام مراحل', '↑ ۳ مورد'], ['نیازمند پیگیری', '۰۵', 'موعد یا پاسخ', '۲ فوری'], ['تحویل این هفته', '۰۷', 'برنامه‌ریزی‌شده', '۱ تأیید نشده'], ['گفت‌وگوی باز', '۱۱', 'خریدار و کارخانه', '۴ تازه']],
     emphasis: 'دو تحویل برنامه‌ریزی‌شده هنوز زمان دریافت نهایی ندارند.',
     tasks: [['تأیید بازهٔ تحویل', 'JC-204 · قطعهٔ پلیمری', 'امروز'], ['هماهنگی حمل بین‌شهری', 'JC-198 · تهران ← اصفهان', 'در انتظار'], ['پیگیری بسته‌بندی نمونه', 'JC-211 · نیازمند تأیید دریافت', 'فردا']],
   },
   admin: {
     name: 'کنسول جورچین', userName: 'مدیر دمو', roleName: 'مدیر پلتفرم', avatar: 'م',
-    nav: [['overview', 'سلامت بازار', '◫'], ['factories', 'بررسی کارخانه‌ها', '⌕'], ['reports', 'گزارش‌ها', '⚑'], ['orders', 'سفارش‌های پرریسک', '↗'], ['security', 'اعتماد و دسترسی', '◇']],
+    nav: [['overview', 'سلامت بازار', 'overview'], ['factories', 'بررسی کارخانه‌ها', 'factories'], ['reports', 'گزارش‌ها', 'reports'], ['orders', 'سفارش‌های پرریسک', 'orders'], ['security', 'اعتماد و دسترسی', 'security']],
     metrics: [['بازدید در انتظار', '۰۷', 'ثبت‌نام کارخانه', '۲ مورد امروز'], ['گزارش باز', '۰۳', 'نیازمند triage', '۱ فوری'], ['سفارش در پایش', '۲۸', 'نمونهٔ بازار', '۴ نیاز پیگیری'], ['پروفایل تکمیل‌شده', '۶۴٪', 'از کارخانه‌های نمونه', '↑ ۶٪']],
     emphasis: 'یک درخواست بازدید میدانی در صف بررسی است؛ نشان تأیید صادر نشده.',
     tasks: [['بازبینی مدارک کارخانه', 'تجهیزات پزشکی سپهر · مدارک ناقص', 'در انتظار'], ['رسیدگی به گزارش سفارش', 'JC-198 · اختلاف زمان‌بندی', 'نیازمند اقدام'], ['درخواست بازدید میدانی', 'صنایع پلیمری مهر · استان البرز', 'فردا']],
@@ -156,7 +172,7 @@ function renderDashboard() {
   if (!activeAccount) return;
   const role = roles[activeAccount.role];
   dashboardNavigation.innerHTML = role.nav.map(([key, label, icon]) => `
-    <button class="dash-nav-item${activeTab === key ? ' active' : ''}" type="button" data-dash-tab="${key}" aria-current="${activeTab === key ? 'page' : 'false'}"><span class="dash-nav-icon">${icon}</span>${label}${key === 'opportunities' && activeAccount.role === 'factory' ? '<i class="dash-nav-count">۶</i>' : ''}</button>`).join('');
+    <button class="dash-nav-item${activeTab === key ? ' active' : ''}" type="button" data-dash-tab="${key}" aria-current="${activeTab === key ? 'page' : 'false'}"><span class="dash-nav-icon">${navIcons[icon] || ''}</span>${label}${key === 'opportunities' && activeAccount.role === 'factory' ? '<i class="dash-nav-count">۶</i>' : ''}</button>`).join('');
   dashboardMain.innerHTML = `
     <div class="dash-page-heading"><div><span class="dash-eyebrow">${escapeHTML(role.roleName)} · فضای کاری نمایشی</span><h1>${escapeHTML(role.name)}</h1><p>${new Intl.DateTimeFormat('fa-IR', { dateStyle: 'full' }).format(new Date())} <span>·</span> داده‌های نمونه</p></div><button class="button button-dark" type="button" data-demo-action="quick">＋ اقدام سریع</button></div>
     ${activeTab === 'overview' ? renderOverview(role) : renderDashboardTab(role, activeTab)}
