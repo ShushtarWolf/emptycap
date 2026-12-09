@@ -102,6 +102,15 @@ function showLoginError(message) {
   error.classList.remove('hidden');
 }
 
+function normalizeDemoCredential(value) {
+  return String(value).normalize('NFKC')
+    .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, (digit) => {
+      const code = digit.charCodeAt(0);
+      return String(code - (code <= 0x0669 ? 0x0660 : 0x06F0));
+    })
+    .trim();
+}
+
 function loginInfo() {
   const accountCards = accounts.map((account) => `
     <article class="demo-account-card">
@@ -116,8 +125,8 @@ function loginInfo() {
     <div class="login-demo-warning"><b>اطلاعات ورود نمایشی</b><span>این نام‌های کاربری و گذرواژه‌ها در کد صفحه قابل مشاهده‌اند؛ از آن‌ها یا گذرواژهٔ مشابه برای هیچ حساب واقعی استفاده نکنید.</span></div>
     <form id="demoLoginForm" class="demo-login-form">
       <div class="form-grid">
-        <div class="field"><label for="demoUser">نام کاربری</label><input id="demoUser" name="username" autocomplete="off" required /></div>
-        <div class="field"><label for="demoPass">گذرواژه</label><input id="demoPass" name="password" type="password" autocomplete="off" required /></div>
+        <div class="field"><label for="demoUser">نام کاربری</label><input id="demoUser" name="username" autocomplete="off" autocapitalize="none" spellcheck="false" inputmode="email" required /></div>
+        <div class="field"><label for="demoPass">گذرواژه</label><input id="demoPass" name="password" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required /></div>
       </div>
       <p class="login-error hidden" id="demoLoginError" role="alert"></p>
       <div class="modal-actions"><button class="button button-dark" type="submit">ورود به پنل <span>←</span></button></div>
@@ -140,9 +149,10 @@ function loginInfo() {
 
   document.querySelector('#demoLoginForm').addEventListener('submit', (event) => {
     event.preventDefault();
-    const user = document.querySelector('#demoUser').value.trim();
-    const password = document.querySelector('#demoPass').value;
-    const account = accounts.find((item) => item.user === user && item.password === password);
+    const user = normalizeDemoCredential(document.querySelector('#demoUser').value).toLowerCase();
+    const password = normalizeDemoCredential(document.querySelector('#demoPass').value);
+    const account = accounts.find((item) => normalizeDemoCredential(item.user).toLowerCase() === user
+      && normalizeDemoCredential(item.password) === password);
     if (!account) {
       showLoginError('نام کاربری یا گذرواژهٔ نمایشی درست نیست. از یکی از حساب‌های نمونه استفاده کنید.');
       return;
