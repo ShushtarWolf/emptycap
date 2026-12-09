@@ -8,7 +8,7 @@ const stockListings = [
   {
     id: 'ch30-fixed', industry: 'medical', category: 'medical-consumable', industryLabel: 'تجهیزات پزشکی', categoryLabel: 'مصرفی پزشکی',
     product: 'ساکشن‌تیوب CH30', model: 'CH30', spec: 'طول ۲ متر · بسته‌بندی پلمب', quantity: 10000, unit: 'عدد', minimum: 1000,
-    city: 'تهران', due: 'تحویل این هفته', method: 'fixed', unitPrice: 3800, batch: 'CH30-T-1405-04', expiry: '۱۴۰۷/۱۰',
+    city: 'تهران', province: 'tehran', shelfLifeMonths: 25, due: 'تحویل این هفته', method: 'fixed', unitPrice: 3800, batch: 'CH30-T-1405-04', expiry: '۱۴۰۷/۱۰',
     seller: 'شرکت پخش نمونهٔ سلامت', sellerStatus: 'فروشندهٔ نمونه · احراز نشده', image: 'packaging.webp',
     packaging: 'کارتن پلمب، ۵۰ عدد در هر بستهٔ داخلی', docs: 'فهرست سری ساخت و برگهٔ مشخصات نمایشی؛ مدرک واقعی در نمونه وجود ندارد.',
     shipping: 'حمل از انبار با هماهنگی خریدار و فروشنده', settlement: 'فاکتور فروشنده؛ پرداخت مستقیم به فروشنده در محصول واقعی',
@@ -16,7 +16,7 @@ const stockListings = [
   {
     id: 'ch30-sealed', industry: 'medical', category: 'medical-consumable', industryLabel: 'تجهیزات پزشکی', categoryLabel: 'مصرفی پزشکی',
     product: 'ساکشن‌تیوب CH30', model: 'CH30', spec: 'طول ۲ متر · کارتن پلمب · سری ساخت نمونه', quantity: 5000, unit: 'عدد', minimum: 1000,
-    city: 'البرز', due: 'پایان مهلت: ۱۸ دی', method: 'auction', unitPrice: 0, reserveFloor: 3500, batch: 'CH30-A-1405-03', expiry: '۱۴۰۷/۰۹',
+    city: 'البرز', province: 'alborz', shelfLifeMonths: 24, due: 'پایان مهلت: ۱۸ دی', method: 'auction', unitPrice: 0, reserveFloor: 3500, batch: 'CH30-A-1405-03', expiry: '۱۴۰۷/۰۹',
     seller: 'عرضه‌کنندهٔ فرضی پزشکی', sellerStatus: 'فروشندهٔ نمونه · احراز نشده', image: 'plastic.webp',
     packaging: 'کارتن پلمب؛ وضعیت و سلامت بسته باید پیش از معامله تأیید شود.', docs: 'مدارک ساختگی برای نشان‌دادن سطح دسترسی سند.',
     shipping: 'شرط حمل ثابت در پیشنهاد فروشنده: هماهنگی باربری با خریدار', settlement: 'تسویهٔ مستقیم با فروشنده پس از توافق',
@@ -24,7 +24,7 @@ const stockListings = [
   {
     id: 'polymer-pack', industry: 'polymer', category: 'polymer-packaging', industryLabel: 'بسته‌بندی پلیمری', categoryLabel: 'ظرف و بسته‌بندی',
     product: 'ظرف پلی‌پروپیلن دردار ۲۵۰ میلی‌لیتری', model: 'PP-250', spec: 'ظرف نمونهٔ خالی · بدون ادعای مصرف پزشکی', quantity: 4200, unit: 'عدد', minimum: 500,
-    city: 'قزوین', due: 'قابل تحویل پس از بازبینی', method: 'fixed', unitPrice: 2100, batch: 'PP-250-1405-02', expiry: '—',
+    city: 'قزوین', province: 'qazvin', shelfLifeMonths: null, due: 'قابل تحویل پس از بازبینی', method: 'fixed', unitPrice: 2100, batch: 'PP-250-1405-02', expiry: '—',
     seller: 'تأمین‌کنندهٔ فرضی پلیمری', sellerStatus: 'فروشندهٔ نمونه · احراز نشده', image: 'plastic.webp',
     packaging: 'کارتن معمولی؛ وضعیت بسته‌بندی نیازمند بررسی است.', docs: 'مدرک واقعی در این آگهی نمونه ارائه نشده است.',
     shipping: 'هزینه و مسئولیت حمل در پیش‌فاکتور فروشنده درج شود', settlement: 'فاکتور فروشنده؛ بدون پردازش پرداخت در این نسخه',
@@ -35,21 +35,21 @@ const capacityWindows = [
   {
     id: 'window-ch30', industry: 'medical', category: 'medical-consumable', industryLabel: 'تجهیزات پزشکی', categoryLabel: 'مصرفی پزشکی',
     product: 'ساکشن‌تیوب CH30', model: 'CH30', spec: 'طول ۲ متر · بسته‌بندی تکی', capacity: 20000, unit: 'عدد', minimum: 10000,
-    window: 'نیمهٔ دوم دی', start: '۱۴۰۵/۱۰/۱۵', end: '۱۴۰۵/۱۰/۳۰', delivery: 'اوایل بهمن ۱۴۰۵',
+    city: 'تهران', province: 'tehran', window: 'نیمهٔ دوم دی', start: '۱۴۰۵/۱۰/۱۵', end: '۱۴۰۵/۱۰/۳۰', delivery: 'اوایل بهمن ۱۴۰۵',
     material: 'تأمین مواد اولیه با خریدار؛ باید در پیشنهاد نهایی تأیید شود', packaging: 'بسته‌بندی تکی', qc: 'معیارهای آزمون و پذیرش باید پیش از قرارداد توافق شوند',
     brands: ['با برند کارخانه', 'با برند سفارش‌دهنده'], lastConfirmed: '۱۴۰۵/۰۹/۲۵', factory: 'کارخانهٔ نمونهٔ تولید پزشکی', image: 'equipment.webp',
   },
   {
     id: 'window-pack', industry: 'medical', category: 'medical-packaging', industryLabel: 'تجهیزات پزشکی', categoryLabel: 'بسته‌بندی پزشکی',
     product: 'کارتن حمل کیت تشخیصی', model: 'BOX-DX', spec: 'مقوای چندلایه · چاپ تک‌رنگ', capacity: 18000, unit: 'عدد', minimum: 3000,
-    window: 'هفتهٔ اول بهمن', start: '۱۴۰۵/۱۱/۰۱', end: '۱۴۰۵/۱۱/۰۸', delivery: 'تا ۲۰ بهمن ۱۴۰۵',
+    city: 'تهران', province: 'tehran', window: 'هفتهٔ اول بهمن', start: '۱۴۰۵/۱۱/۰۱', end: '۱۴۰۵/۱۱/۰۸', delivery: 'تا ۲۰ بهمن ۱۴۰۵',
     material: 'مقوا با مشخصات مورد تأیید خریدار', packaging: 'بسته‌بندی پالت‌شده', qc: 'نمونهٔ ابعادی و آزمون استحکام پیش از تولید',
     brands: ['با برند کارخانه', 'با برند سفارش‌دهنده'], lastConfirmed: '۱۴۰۵/۰۹/۲۲', factory: 'واحد نمونهٔ چاپ و بسته‌بندی', image: 'packaging.webp',
   },
   {
     id: 'window-polymer', industry: 'polymer', category: 'polymer-packaging', industryLabel: 'بسته‌بندی پلیمری', categoryLabel: 'ظرف و بسته‌بندی',
     product: 'ظرف PP دردار ۲۵۰ میلی‌لیتری', model: 'PP-250', spec: 'تزریق پلاستیک · مشخصات گرید باید نهایی شود', capacity: 12000, unit: 'عدد', minimum: 5000,
-    window: 'نیمهٔ دوم بهمن', start: '۱۴۰۵/۱۱/۱۵', end: '۱۴۰۵/۱۱/۲۸', delivery: 'تا ۱۰ اسفند ۱۴۰۵',
+    city: 'قزوین', province: 'qazvin', window: 'نیمهٔ دوم بهمن', start: '۱۴۰۵/۱۱/۱۵', end: '۱۴۰۵/۱۱/۲۸', delivery: 'تا ۱۰ اسفند ۱۴۰۵',
     material: 'مسئولیت مواد و گرید در استعلام تعیین شود', packaging: 'کارتن یا بسته‌بندی مورد توافق', qc: 'نمونهٔ اولیه و ابعاد پیش از تولید تأیید شود',
     brands: ['با برند کارخانه', 'با برند سفارش‌دهنده'], lastConfirmed: '۱۴۰۵/۰۹/۲۴', factory: 'واحد نمونهٔ تزریق پلیمری', image: 'plastic.webp',
   },
@@ -69,6 +69,7 @@ const scenario = {
   unitPrice: 3800,
   myBid: '',
   selectedOffer: '',
+  reservation: null,
   events: [],
 };
 
@@ -118,12 +119,13 @@ function sampleWarning(extra = 'این نسخه فقط در مرورگر پیش�
   return `<div class="demo-boundary"><b>پیش‌نمایش تعاملی · دادهٔ ساختگی</b><span>${esc(extra)}</span></div>`;
 }
 
-function matchesItem(item, query, industry, category) {
+function matchesItem(item, query, industry, category, model = 'all') {
   const normalized = query.trim().toLocaleLowerCase('fa');
   const haystack = `${item.product} ${item.model} ${item.spec} ${item.industryLabel} ${item.categoryLabel} ${item.factory || ''} ${item.seller || ''}`.toLocaleLowerCase('fa');
   return (!normalized || haystack.includes(normalized))
     && (industry === 'all' || item.industry === industry)
-    && (category === 'all' || item.category === category);
+    && (category === 'all' || item.category === category)
+    && (model === 'all' || item.model === model);
 }
 function stockCard(item) {
   const priceBlock = item.method === 'fixed'
@@ -135,24 +137,51 @@ function stockCard(item) {
   return `<article class="trade-card stock-listing-card">
     <div class="trade-card-image"><img src="${ASSET_BASE}images/${esc(item.image)}" alt="تصویر نمونه از بسته‌بندی یا محیط تولید؛ نه تصویر دقیق کالا" loading="lazy"><span class="trade-sample-tag">نمونه</span><span class="trade-method-tag ${item.method === 'auction' ? 'auction' : ''}">${item.method === 'fixed' ? 'قیمت قطعی' : 'حراج محرمانه'}</span></div>
     <div class="trade-card-body"><div class="trade-taxonomy"><span>${esc(item.industryLabel)}</span><i>/</i><span>${esc(item.categoryLabel)}</span></div><h3>${esc(item.product)} <bdi>${esc(item.model)}</bdi></h3><p>${esc(item.spec)}</p>
-      <div class="trade-facts"><span><small>موجودی اعلام‌شده</small><b>${faNumber(item.quantity)} ${esc(item.unit)}</b></span><span><small>حداقل خرید</small><b>${faNumber(item.minimum)} ${esc(item.unit)}</b></span><span><small>محل انبار</small><b>${esc(item.city)}</b></span><span><small>موعد</small><b>${esc(item.due)}</b></span></div>
+      <div class="trade-facts"><span><small>موجودی اعلام‌شده</small><b>${faNumber(item.quantity)} ${esc(item.unit)}</b></span><span><small>حداقل خرید</small><b>${faNumber(item.minimum)} ${esc(item.unit)}</b></span><span><small>محل انبار</small><b>${esc(item.city)}</b></span><span><small>موعد</small><b>${esc(item.due)}</b></span><span><small>سری ساخت / انقضا</small><b>${esc(item.batch)} · ${esc(item.expiry)}</b></span></div>
       ${priceBlock}<div class="trade-card-foot"><span>${esc(item.sellerStatus)}</span><button type="button" class="text-link-button" data-stock-open="${esc(item.id)}">جزئیات <span aria-hidden="true">←</span></button></div>
       <div class="trade-card-action">${action}</div></div></article>`;
 }
+function activeReservation() {
+  const reservation = scenario.reservation;
+  if (reservation?.status === 'temporary' && reservation.expiresAt <= Date.now()) {
+    scenario.reservation = null;
+    scenario.factoryStatus = 'رزرو موقت منقضی شد · نمونه';
+    scenario.events.push({ date: 'هم‌اکنون · نمونه', label: 'رزرو موقت ظرفیت منقضی شد؛ ظرفیت نمایشی آزاد شد', actor: 'سامانهٔ نمایشی', next: 'ارسال درخواست تازه یا انتخاب بازهٔ دیگر' });
+    return null;
+  }
+  return reservation;
+}
+function availableCapacity(item) {
+  const reservation = activeReservation();
+  const held = reservation?.windowId === item.id ? reservation.quantity : 0;
+  return Math.max(item.capacity - held, 0);
+}
 function capacityCard(item) {
-  return `<article class="trade-card capacity-window-card"><div class="trade-card-image"><img src="${ASSET_BASE}images/${esc(item.image)}" alt="تصویر نمونه از کارخانه؛ ظرفیت واقعی را تأیید نمی‌کند" loading="lazy"><span class="trade-sample-tag">بازهٔ نمونه</span><span class="capacity-window-label">${esc(item.window)}</span></div><div class="trade-card-body"><div class="trade-taxonomy"><span>${esc(item.industryLabel)}</span><i>/</i><span>${esc(item.categoryLabel)}</span></div><h3>${esc(item.product)} <bdi>${esc(item.model)}</bdi></h3><p>${esc(item.spec)}</p><div class="trade-facts"><span><small>ظرفیت قابل سفارش</small><b>${faNumber(item.capacity)} ${esc(item.unit)}</b></span><span><small>حداقل سفارش</small><b>${faNumber(item.minimum)} ${esc(item.unit)}</b></span><span><small>بازهٔ تولید</small><b>${esc(item.start)} تا ${esc(item.end)}</b></span><span><small>موعد تحویل</small><b>${esc(item.delivery)}</b></span></div><div class="capacity-card-meta"><span>آخرین تأیید ظرفیت: ${esc(item.lastConfirmed)}</span><span>${esc(item.factory)}</span></div><div class="trade-card-action"><button class="button button-dark" type="button" data-capacity-detail="${esc(item.id)}">مشاهده و استعالم ساخت</button></div></div></article>`;
+  return `<article class="trade-card capacity-window-card"><div class="trade-card-image"><img src="${ASSET_BASE}images/${esc(item.image)}" alt="تصویر نمونه از کارخانه؛ ظرفیت واقعی را تأیید نمی‌کند" loading="lazy"><span class="trade-sample-tag">بازهٔ نمونه</span><span class="capacity-window-label">${esc(item.window)}</span></div><div class="trade-card-body"><div class="trade-taxonomy"><span>${esc(item.industryLabel)}</span><i>/</i><span>${esc(item.categoryLabel)}</span></div><h3>${esc(item.product)} <bdi>${esc(item.model)}</bdi></h3><p>${esc(item.spec)}</p><div class="trade-facts"><span><small>ظرفیت قابل سفارش</small><b>${faNumber(availableCapacity(item))} ${esc(item.unit)}</b></span><span><small>حداقل سفارش</small><b>${faNumber(item.minimum)} ${esc(item.unit)}</b></span><span><small>بازهٔ تولید</small><b>${esc(item.start)} تا ${esc(item.end)}</b></span><span><small>موعد تحویل</small><b>${esc(item.delivery)}</b></span></div><div class="capacity-card-meta"><span>آخرین تأیید ظرفیت: ${esc(item.lastConfirmed)}</span><span>${esc(item.factory)}</span></div><div class="trade-card-action"><button class="button button-dark" type="button" data-capacity-detail="${esc(item.id)}">مشاهده و استعالم ساخت</button></div></div></article>`;
 }
 function renderMarketplace() {
   const query = $('#marketSearch')?.value || '';
   const industry = $('#readyIndustryFilter')?.value || 'all';
   const category = $('#readyCategoryFilter')?.value || 'all';
   const method = $('#readyMethodFilter')?.value || 'all';
-  const stockMatches = stockListings.filter((item) => matchesItem(item, query, industry, category) && (method === 'all' || item.method === method));
+  const model = $('#readyModelFilter')?.value || 'all';
+  const province = $('#readyProvinceFilter')?.value || 'all';
+  const minQuantity = Number($('#readyQuantityFilter')?.value || 0);
+  const shelfLife = $('#readyShelfLifeFilter')?.value || 'all';
+  const stockMatches = stockListings.filter((item) => matchesItem(item, query, industry, category, model)
+    && (method === 'all' || item.method === method)
+    && (province === 'all' || item.province === province)
+    && item.quantity >= minQuantity
+    && (shelfLife === 'all' || (shelfLife === 'none' ? item.shelfLifeMonths == null : item.shelfLifeMonths != null && item.shelfLifeMonths >= Number(shelfLife))));
   const capacityMatches = capacityWindows.filter((item) => matchesItem(item, query, industry, category));
-  $('#readyListingGrid').innerHTML = stockMatches.map(stockCard).join('') || '<div class="trade-empty">موجودی منطبق پیدا نشد. گروه یا فیلتر را تغییر دهید یا درخواست خرید ثبت کنید.</div>';
+  $('#readyListingGrid').innerHTML = stockMatches.map(stockCard).join('') || '<div class="trade-empty">موجودی منطبق پیدا نشد. فیلترها را تغییر دهید یا درخواست خرید ثبت کنید.</div>';
   $('#capacityWindowGrid').innerHTML = capacityMatches.map(capacityCard).join('') || '<div class="trade-empty">بازهٔ ظرفیت منطبق پیدا نشد. برای این کالا درخواست خرید یا استعالم ثبت کنید.</div>';
   $('#readyResultCount').textContent = `${faNumber(stockMatches.length)} نتیجه`;
   $('#capacityResultCount').textContent = `${faNumber(capacityMatches.length)} نتیجه`;
+  const filterIds = ['readyIndustryFilter', 'readyCategoryFilter', 'readyMethodFilter', 'readyModelFilter', 'readyProvinceFilter', 'readyQuantityFilter', 'readyShelfLifeFilter'];
+  const applied = filterIds.filter((id) => { const control = $(`#${id}`); return control && control.value !== 'all'; }).length;
+  const state = $('#readyFilterState');
+  if (state) state.textContent = applied ? `${faNumber(applied)} فیلتر فعال · ${faNumber(stockMatches.length)} نتیجه` : `همهٔ آگهی‌ها · ${faNumber(stockMatches.length)} نتیجه`;
 }
 
 function renderTracker() {
@@ -173,10 +202,12 @@ function renderTracker() {
     ? `<div class="track-actions"><button type="button" data-track-action="production">شروع تولید</button><button type="button" data-track-action="ready">آمادهٔ ارسال</button><button type="button" data-track-action="factoryAccept">تأیید پذیرش</button><button type="button" data-trade-action="reportMismatch">اعلام مغایرت</button></div>`
     : '<p class="track-next">پس از خرید بخشی از موجودی، مقدار مانده به فرم استعالم منتقل می‌شود و پیش از ارسال قابل بازبینی است.</p>';
   const eventLine = scenario.events.length ? `<ol class="track-event-list">${scenario.events.slice(-4).reverse().map((event) => `<li><span>${esc(event.date)}</span><b>${esc(event.label)}</b><small>${esc(event.actor)} · اقدام بعدی: ${esc(event.next)}</small></li>`).join('')}</ol>` : '<p class="track-next">تاریخچهٔ رویدادها پس از تعامل نمایشی در همین مرورگر ظاهر می‌شود.</p>';
+  const reservation = activeReservation();
+  const reservationPanel = reservation ? `<aside class="reservation-state-card"><div><b>${reservation.status === 'temporary' ? 'رزرو موقت ظرفیت' : 'رزرو قطعیِ نمایشی'}</b><span>${faNumber(reservation.quantity)} عدد · ${esc(scenario.factoryName)} · ظرفیت آزاد این پنجره: ${faNumber(availableCapacity(capacityWindows.find((item) => item.id === reservation.windowId) || capacityWindows[0]))} عدد</span></div>${reservation.status === 'temporary' ? `<span class="reservation-countdown" data-reservation-countdown="${reservation.expiresAt}">۳۰ ثانیه</span><button type="button" data-trade-action="confirmCapacityReservation">تأیید قطعی نمایشی</button>` : '<span class="reservation-countdown">بدون انقضا · فقط در این نشست</span>'}<button type="button" class="reservation-cancel" data-trade-action="cancelReservation">آزادکردن ظرفیت</button></aside>` : scenario.factoryStatus.includes('منقضی شد') ? '<p class="reservation-expired-note">رزرو موقت منقضی شد و ظرفیت نمایشی آزاد شد.</p>' : '';
   $('#splitOrderTracker').innerHTML = `<div class="parent-request-summary"><div><small>نیاز کل</small><b>${faNumber(scenario.total)} عدد CH30</b></div><div><small>مقدار باقی‌مانده</small><b>${faNumber(pendingQty)} عدد</b></div><div><small>روش تأمین</small><b>موجودی آماده + ساخت</b></div><div class="parent-progress"><span style="width:${readyProgress}%"></span></div><small>مقدار خریداری‌شده از موجودی آماده: ${faNumber(scenario.readyQuantity)} از ${faNumber(scenario.total)} عدد</small></div>
     <div class="child-order-grid"><article class="child-order-card"><div class="child-order-head"><span>زیرمسیر ۱ · موجودی آماده</span><b>${esc(scenario.readyRef)}</b></div><h3>ساکشن‌تیوب CH30 · موجودی نمونه</h3><div class="trade-facts"><span><small>خریداری‌شده</small><b>${faNumber(scenario.readyQuantity)} / ${faNumber(10000)} عدد</b></span><span><small>مبلغ نمونه</small><b>${formatMoney(readyTotal)}</b></span><span><small>موعد</small><b>${esc(scenario.readyDue)}</b></span><span><small>وضعیت</small><b class="text-status">${esc(scenario.readyStatus)}</b></span></div><div class="track-progress"><span style="width:${readyProgress}%"></span></div>${readyActions}</article>
     <article class="child-order-card"><div class="child-order-head"><span>زیرمسیر ۲ · ظرفیت تولید</span><b>${esc(scenario.factoryRef)}</b></div><h3>ساکشن‌تیوب CH30 · استعالم کارخانه</h3><div class="trade-facts"><span><small>مقدار مورد استعالم</small><b>${faNumber(factoryQty)} عدد</b></span><span><small>کارخانه</small><b>${esc(scenario.factoryName)}</b></span><span><small>موعد</small><b>${esc(scenario.factoryDue)}</b></span><span><small>وضعیت</small><b class="text-status">${esc(scenario.factoryStatus)}</b></span></div><div class="track-progress"><span style="width:${factoryProgress}%"></span></div>${factoryActions}</article></div>
-    <div class="split-tracker-bottom"><div><h3>آخرین رویدادها</h3>${eventLine}</div><div class="split-primary-action">${quoteButton}<small>هر زیرمسیر رسید، مبلغ و موعد مستقل دارد. در نمونهٔ ثابت هیچ پرداخت یا درخواست واقعی ثبت نمی‌شود.</small></div></div>`;
+    <div class="split-tracker-bottom"><div><h3>آخرین رویدادها</h3>${eventLine}</div><div class="split-primary-action">${quoteButton}<small>هر زیرمسیر رسید، مبلغ و موعد مستقل دارد. در نمونهٔ ثابت هیچ پرداخت یا درخواست واقعی ثبت نمی‌شود.</small></div></div>${reservationPanel}`;
 }
 function addEvent(label, actor, next) {
   scenario.events.push({ date: '۱۴۰۵/۱۰/۰۸ · نمونه', label, actor, next });
@@ -249,7 +280,7 @@ function reservationPreview(id) {
   if (!quote) return;
   scenario.selectedOffer = id;
   scenario.factoryName = quote.factory;
-  openModal(`<div class="modal-kicker">RESERVATION PREVIEW · NO CONTRACT</div><h2 id="modalTitle">رزرو موقت ظرفیت؟</h2><p class="modal-lede">${esc(quote.factory)} · ${esc(quote.lead)} · ${esc(quote.valid)}</p><div class="confirm-panel"><strong>${formatMoney(quote.unitPrice)} برای هر عدد · ${formatMoney(quote.unitPrice * (scenario.factoryQuantity || 20000))} جمع نمونه</strong>رزرو موقت تا پایان زمان نمایشی؛ ظرفیت فقط پس از قرارداد و ثبت توافق طرفین قطعی می‌شود. هیچ پرداخت یا قرارداد ایجاد نمی‌شود.</div><div class="modal-actions"><button class="button button-dark" type="button" data-trade-action="confirmReservation">تأیید رزرو نمایشی</button><button class="button button-outline" type="button" data-trade-action="alternateDate">درخواست تاریخ جایگزین</button><button class="button button-light" type="button" data-trade-action="closeModal">بازگشت</button></div>`);
+  openModal(`<div class="modal-kicker">RESERVATION PREVIEW · NO CONTRACT</div><h2 id="modalTitle">رزرو موقت ظرفیت؟</h2><p class="modal-lede">${esc(quote.factory)} · ${esc(quote.lead)} · ${esc(quote.valid)}</p><div class="confirm-panel"><strong>${formatMoney(quote.unitPrice)} برای هر عدد · ${formatMoney(quote.unitPrice * (scenario.factoryQuantity || 20000))} جمع نمونه</strong>رزرو موقت در این نمونه فقط ۳۰ ثانیه فعال می‌ماند؛ شمارش و آزادشدن ظرفیت فقط در همین صفحه شبیه‌سازی می‌شود. هیچ پرداخت یا قرارداد ایجاد نمی‌شود.</div><div class="modal-actions"><button class="button button-dark" type="button" data-trade-action="createTempReservation">ایجاد رزرو موقت ۳۰ ثانیه‌ای</button><button class="button button-outline" type="button" data-trade-action="alternateDate">درخواست تاریخ جایگزین</button><button class="button button-light" type="button" data-trade-action="closeModal">بازگشت</button></div>`);
 }
 function alternateDateForm() {
   openModal(`<div class="modal-kicker">ALTERNATE DATE · SIMULATION</div><h2 id="modalTitle">بازهٔ زمانی جایگزین پیشنهاد کنید.</h2><form id="alternateDateForm"><div class="form-grid"><div class="field"><label for="alternateDate">تاریخ پیشنهادی</label><input id="alternateDate" type="text" placeholder="مثلاً نیمهٔ اول بهمن ۱۴۰۵" required></div><div class="field"><label for="alternateDelivery">موعد تحویل مدنظر</label><input id="alternateDelivery" type="text" placeholder="مثلاً تا ۲۰ بهمن"></div><div class="field full"><label for="alternateReason">توضیح</label><textarea id="alternateReason" placeholder="چه زمانی برای شما مناسب است؟"></textarea></div></div><div class="modal-actions"><button class="button button-dark" type="submit">پیش‌نمایش درخواست تاریخ</button><button class="button button-light" type="button" data-trade-action="closeModal">انصراف</button></div></form>${sampleWarning()}`);
@@ -365,7 +396,36 @@ function handleClick(event) {
     rfqRemainder: () => capacityInquiryForm('window-ch30', { quantity: Math.max(scenario.total - scenario.readyQuantity, 0), product: 'ساکشن‌تیوب CH30 · طول ۲ متر', destination: 'تهران', deadline: 'نیمهٔ دوم دی ۱۴۰۵' }),
     compareQuotes,
     alternateDate: alternateDateForm,
-    confirmReservation: () => { scenario.factoryStatus = 'رزرو موقت ظرفیت تا پایان امروز · نمونه'; scenario.factoryDue = 'موعد پیشنهادی کارخانه · نمونه'; addEvent('ظرفیت به‌طور موقت رزرو شد', 'خریدار و کارخانه', 'تأیید مشخصات و توافق پرداخت'); showToast('رزرو موقت فقط برای پیش‌نمایش ثبت شد.'); },
+    createTempReservation: () => {
+      const quantity = scenario.factoryQuantity || Math.max(scenario.total - scenario.readyQuantity, 20000);
+      const window = capacityWindows.find((item) => item.id === 'window-ch30');
+      if (scenario.reservation) return showToast('یک رزرو نمونهٔ فعال وجود دارد؛ ابتدا آن را آزاد یا قطعی کنید.');
+      if (!window || quantity > window.capacity) return showToast('مقدار نمونه از ظرفیت این بازه بیشتر است؛ تاریخ جایگزین را انتخاب کنید.');
+      scenario.reservation = { windowId: window.id, quantity, status: 'temporary', expiresAt: Date.now() + 30000, quoteId: scenario.selectedOffer };
+      scenario.factoryStatus = 'رزرو موقت ظرفیت · ۳۰ ثانیه · نمونه';
+      scenario.factoryDue = window.delivery;
+      addEvent(`رزرو موقت ${faNumber(quantity)} عدد ظرفیت آغاز شد`, 'خریدار و کارخانه', 'تأیید یا آزادکردن ظرفیت پیش از پایان شمارش');
+      renderMarketplace();
+      showToast('رزرو موقت ۳۰ ثانیه‌ای فقط در همین مرورگر آغاز شد.');
+    },
+    confirmCapacityReservation: () => {
+      const reservation = activeReservation();
+      if (!reservation) { renderTracker(); return showToast('رزرو موقت منقضی شده است؛ ظرفیت نمایشی آزاد شد.'); }
+      reservation.status = 'confirmed';
+      reservation.expiresAt = null;
+      scenario.factoryStatus = 'رزرو قطعی ظرفیت در نمونه؛ توافق واقعی ثبت نشده';
+      addEvent('رزرو قطعی نمایشی شد؛ ظرفیت آزاد کاهش یافت', 'خریدار و کارخانه', 'تأیید مشخصات، قرارداد و شرایط پیش‌پرداخت بین طرفین');
+      renderMarketplace();
+      showToast('ظرفیت فقط در این نمونه و تا پایان نشست کم شد.');
+    },
+    cancelReservation: () => {
+      if (!scenario.reservation) return showToast('رزروی برای آزادکردن وجود ندارد.');
+      scenario.reservation = null;
+      scenario.factoryStatus = 'رزرو نمونه آزاد شد';
+      addEvent('ظرفیت رزروشده در نمونه آزاد شد', 'خریدار', 'در صورت نیاز، بازهٔ دیگری انتخاب شود');
+      renderMarketplace();
+      showToast('ظرفیت نمایشی آزاد شد؛ هیچ ظرفیت واقعی تغییر نکرد.');
+    },
     guideBuyer: () => textGuide('buyer'),
     guideSeller: () => textGuide('seller'),
     reportMismatch: mismatchForm,
@@ -493,13 +553,36 @@ function handleSubmit(event) {
   }
 }
 
+setInterval(() => {
+  const hadReservation = Boolean(scenario.reservation);
+  const reservation = activeReservation();
+  if (hadReservation && !reservation) {
+    renderTracker();
+    renderMarketplace();
+  } else if (reservation?.status === 'temporary') {
+    const seconds = Math.max(0, Math.ceil((reservation.expiresAt - Date.now()) / 1000));
+    document.querySelectorAll('[data-reservation-countdown]').forEach((node) => { node.textContent = `${faNumber(seconds)} ثانیه تا پایان`; });
+  }
+}, 1000);
+
 $('#brandSwitch')?.addEventListener('change', (event) => updateBrand(event.target.value));
 $('#marketSearch')?.addEventListener('input', renderMarketplace);
 $('#marketSearchButton')?.addEventListener('click', () => {
   renderMarketplace();
   $('#readyMarket')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
-['readyIndustryFilter', 'readyCategoryFilter', 'readyMethodFilter'].forEach((id) => $(`#${id}`)?.addEventListener('change', renderMarketplace));
+['readyIndustryFilter', 'readyCategoryFilter', 'readyMethodFilter', 'readyModelFilter', 'readyProvinceFilter', 'readyQuantityFilter', 'readyShelfLifeFilter'].forEach((id) => $(`#${id}`)?.addEventListener('change', renderMarketplace));
+const readyFilterPanel = $('#readyFilterPanel');
+const mobileReadyFilters = window.matchMedia('(max-width: 700px)');
+if (readyFilterPanel) {
+  readyFilterPanel.open = !mobileReadyFilters.matches;
+  mobileReadyFilters.addEventListener('change', (event) => { readyFilterPanel.open = !event.matches; });
+}
+$('#clearReadyFilters')?.addEventListener('click', () => {
+  ['readyIndustryFilter', 'readyCategoryFilter', 'readyMethodFilter', 'readyModelFilter', 'readyProvinceFilter', 'readyQuantityFilter', 'readyShelfLifeFilter'].forEach((id) => { const control = $(`#${id}`); if (control) control.value = 'all'; });
+  if ($('#marketSearch')) $('#marketSearch').value = '';
+  renderMarketplace();
+});
 $('#offerCta')?.addEventListener('click', () => openModal(`<div class="modal-kicker">PUBLISH AN OFFER · SAMPLE</div><h2 id="modalTitle">چه چیزی برای عرضه دارید؟</h2><p class="modal-lede">یک مسیر را انتخاب کنید؛ هیچ عرضهٔ واقعی ثبت نمی‌شود.</p><div class="choice-grid"><button type="button" data-trade-action="listStock"><b>محمولهٔ آماده دارم</b><span>قیمت قطعی یا حراج محرمانه</span></button><button type="button" data-trade-action="listCapacity"><b>ظرفیت تولید دارم</b><span>تعریف محصول، مقدار و پنجرهٔ زمانی</span></button></div>${sampleWarning()}`));
 $('#supplierJoin')?.addEventListener('click', orgJoinForm);
 document.addEventListener('click', handleClick);
