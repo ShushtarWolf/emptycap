@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F4F7FB" />
-  <meta name="description" content="جورچین از بازار تولید محصولات پزشکی آغاز می‌کند و برای توسعه به بازار چندصنعتی ظرفیت تولید طراحی می‌شود." />
-  <title>جورچین | بازار ظرفیت تولید</title>
+  <meta name="description" content="بازارگاه عمده‌فروشی جورچین؛ موجودی آماده و ظرفیت تولید برای شرکت‌های ایرانی." />
+  <title>جورچین | بازارگاه تأمین صنعتی</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -17,24 +17,25 @@
   <header class="site-header">
     <a class="brand" href="#top" aria-label="جورچین، صفحهٔ اصلی">
       <img class="brand-logo" src="/images/joorchin.webp" alt="" aria-hidden="true" />
-      <span class="brand-word">جورچین<span class="brand-latin">JOORCHIN</span></span>
+      <span class="brand-word"><span data-brand-name>جورچین</span><span class="brand-latin" data-brand-latin>JOORCHIN</span></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="ناوبری اصلی">
-      <button class="nav-link active" data-view="factories">کارخانه‌های پزشکی</button>
-      <button class="nav-link" data-view="requests">درخواست‌های تولید</button>
-      <a class="nav-link" href="#how">روش کار</a>
-      <a class="nav-link" href="#inventory">کالای در انبار</a>
+      <a class="nav-link" href="#readyMarket">موجودی آماده</a>
+      <a class="nav-link" href="#marketplace">ظرفیت تولید</a>
+      <a class="nav-link" href="#guide">راهنمای خرید و عرضه</a>
+      <a class="nav-link" href="#about">درباره ما</a>
     </nav>
-    <div class="header-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="تغییر به حالت شب" aria-pressed="false"><svg class="theme-icon theme-icon-day" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.3"/><path d="M12 2.5v2M12 19.5v2M4.7 4.7l1.4 1.4m11.8 11.8 1.4 1.4M2.5 12h2m15 0h2M4.7 19.3l1.4-1.4M17.9 6.1l1.4-1.4"/></svg><svg class="theme-icon theme-icon-night" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 15.1A8.2 8.2 0 0 1 8.9 4.5 8.3 8.3 0 1 0 19.5 15.1Z"/><path d="M16.8 4.2v3.2M15.2 5.8h3.2"/></svg></button><button class="button button-outline button-small" id="loginCta" type="button">ورود</button><button class="text-button" id="supplierCta">برای کارخانه‌ها</button><button class="button button-dark button-small" id="requestCta">ثبت درخواست تولید <span>＋</span></button><button class="mobile-menu" id="mobileMenu" type="button" aria-label="باز کردن منو" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button></div>
+    <div class="header-actions"><select class="brand-switch" id="brandSwitch" aria-label="انتخاب نام نمایشی"><option value="joorchin">جورچین</option><option value="mianbar">میان‌بر</option></select><button class="theme-toggle" id="themeToggle" type="button" aria-label="تغییر به حالت شب" aria-pressed="false"><svg class="theme-icon theme-icon-day" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.3"/><path d="M12 2.5v2M12 19.5v2M4.7 4.7l1.4 1.4m11.8 11.8 1.4 1.4M2.5 12h2m15 0h2M4.7 19.3l1.4-1.4M17.9 6.1l1.4-1.4"/></svg><svg class="theme-icon theme-icon-night" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 15.1A8.2 8.2 0 0 1 8.9 4.5 8.3 8.3 0 1 0 19.5 15.1Z"/><path d="M16.8 4.2v3.2M15.2 5.8h3.2"/></svg></button><button class="button button-outline button-small" id="loginCta" type="button">ورود سازمانی</button><button class="text-button" id="supplierCta" type="button">برای کارخانه‌ها</button><button class="button button-outline button-small" id="offerCta" type="button">ثبت عرضه</button><button class="button button-dark button-small" id="requestCta" type="button">ثبت نیاز <span>＋</span></button><button class="mobile-menu" id="mobileMenu" type="button" aria-label="باز کردن منو" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button></div>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
         <div class="eyebrow"><span class="eyebrow-line"></span> فاز نخست · تولید محصولات و تجهیزات پزشکی</div>
-        <h1>برای تولید پزشکی،<br /><em>کارخانهٔ مناسب</em> را پیدا کنید.</h1>
-        <p class="hero-lede">فاز نخست بر تولید پزشکی تمرکز دارد: از بسته‌بندی قرص و کپسول تا قطعات سرنگ و تجهیزات. مسیر بلندمدت جورچین، توسعه به دیگر صنایع و بازار چندمنظورهٔ ظرفیت تولید است.</p>
-        <div class="hero-actions"><button class="button button-dark" data-scroll="marketplace">مشاهدهٔ کارخانه‌ها <span>←</span></button><button class="button button-light" id="heroRequest">ثبت درخواست تولید <span>↗</span></button></div>
+        <h1>کالای آماده پیدا کنید<br />یا <em>سفارش ساخت</em> بدهید.</h1>
+        <p class="hero-lede">موجودی عمدهٔ شرکت‌ها و ظرفیت آزاد کارخانه‌ها را بر اساس تعداد، مشخصات و موعد تحویل بررسی کنید. شروع با مصرفی‌های پزشکی نو، پلمب و قابل‌ردیابی؛ آماده برای گسترش به صنایع دیگر.</p>
+        <div class="home-search"><label for="marketSearch">دنبال چه کالایی هستید؟</label><div class="home-search-field"><input id="marketSearch" type="search" value="ساکشن‌تیوب CH30" placeholder="مثلاً ساکشن‌تیوب CH30" /><button type="button" id="marketSearchButton" aria-label="جستجو">جستجو</button></div><div class="home-search-results" id="marketSearchResults"><button type="button" data-trade-scroll="readyMarket"><b>موجودی آماده</b><span id="readyResultCount">۲ نتیجه</span><small>CH30 · خرید قطعی یا پیشنهاد محرمانه</small></button><button type="button" data-trade-scroll="capacityWindows"><b>ظرفیت تولید</b><span id="capacityResultCount">۳ نتیجه</span><small>CH30 · استعلام از کارخانه</small></button></div></div>
+        <div class="hero-actions"><button class="button button-dark" data-trade-scroll="readyMarket">مشاهدهٔ موجودی آماده <span>←</span></button><button class="button button-light" data-trade-scroll="capacityWindows">یافتن ظرفیت تولید <span>↗</span></button></div>
         <div class="hero-note"><span class="tiny-lock">⌑</span> اطلاعات تماس تا تأیید سفارش پنهان می‌ماند</div>
       </div>
       <div class="hero-art" aria-label="تصویری از یک کارگاه تولیدی">
@@ -47,13 +48,14 @@
     </section>
 
     <section class="metrics-strip" aria-label="نمای کلی نمونهٔ بازار">
-      <div class="metric-intro">بازار در یک نگاه <span>ـ داده‌های نمایشی</span></div>
-      <div class="metric"><b>۰۶</b><span>نمایهٔ کارخانهٔ نمونه</span></div><div class="metric"><b>۰۴</b><span>گروه محصول پزشکی</span></div><div class="metric"><b>۰۷</b><span>درخواست نمونه</span></div><div class="metric metric-last"><span class="metric-live"></span> وضعیت داده‌ها <b>نمایشی</b></div>
+      <div class="metric-intro">دو مسیر تأمین <span>ـ داده‌های کاملاً نمونه</span></div>
+      <div class="metric"><b>۰۲</b><span>آگهی کالای آماده</span></div><div class="metric"><b>۰۳</b><span>بازهٔ ظرفیت نمونه</span></div><div class="metric"><b>۰۱</b><span>درخواست ترکیبی CH30</span></div><div class="metric metric-last"><span class="metric-live"></span> وضعیت داده‌ها <b>نمایشی</b></div>
     </section>
+    <section class="ready-market section-shell" id="readyMarket"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> مسیر اول · موجودی آماده</div><h2>برای نیاز فوری، کالای قابل تحویل پیدا کنید.</h2><p>قیمت واحد، حداقل خرید، سری ساخت و موعد هر آگهی را پیش از درخواست بررسی کنید.</p></div><button class="button button-outline" type="button" data-trade-action="listStock">ثبت محمولهٔ آماده</button></div><div class="trade-filter-row"><label>صنعت<select id="readyIndustryFilter"><option value="all">همهٔ صنایع</option><option value="medical">تجهیزات پزشکی</option><option value="polymer">بسته‌بندی پلیمری</option></select></label><label>گروه محصول<select id="readyCategoryFilter"><option value="all">همهٔ گروه‌ها</option><option value="medical-consumable">مصرفی پزشکی</option><option value="medical-packaging">بسته‌بندی پزشکی</option><option value="polymer-packaging">بسته‌بندی پلیمری</option></select></label><label>روش فروش<select id="readyMethodFilter"><option value="all">هر دو روش فروش</option><option value="fixed">قیمت قطعی</option><option value="auction">حراج محرمانه</option></select></label></div><div id="readyListingGrid" class="trade-card-grid" aria-live="polite"></div><div class="split-scenario-callout"><div><b>سناریوی نمونهٔ خرید ترکیبی</b><p>نیاز ۳۰٬۰۰۰ عدد CH30: ۱۰٬۰۰۰ عدد موجودی آماده + استعلام ساخت برای ۲۰٬۰۰۰ عدد باقی‌مانده.</p></div><button class="button button-dark" type="button" data-trade-action="startSplit">شروع سناریوی CH30</button></div></section>
 
     <section class="marketplace section-shell" id="marketplace">
       <div class="section-heading">
-        <div><div class="eyebrow"><span class="eyebrow-line"></span> فهرست توانمندی‌های پزشکی</div><h2>از محصول تا فرایند، شفاف‌تر انتخاب کنید.</h2><p>گروه محصول، مواد، ظرفیت، حداقل سفارش و نیاز نمونه را مقایسه کنید.</p></div>
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> مسیر دوم · ظرفیت تولید</div><h2>کارخانه را بر پایهٔ پنجرهٔ زمانی انتخاب کنید.</h2><p>صنعت و گروه محصول، مشخصات، حداقل سفارش، موعد و ظرفیت تأییدشده را مقایسه کنید.</p></div>
         <div class="heading-aside"><span class="heading-number">۱ ـ ۰۴</span><span>انتخاب بر اساس<br />توان واقعی تولید</span></div>
       </div>
       <div class="market-controls">
@@ -70,6 +72,7 @@
       <div class="empty-state hidden" id="emptyFactories"><span>⌕</span><h3>ظرفیتی با این مشخصات پیدا نشد.</h3><p>فیلترها را تغییر دهید یا درخواست تولیدتان را ثبت کنید تا تولیدکنندگان مناسب پیشنهاد بگیرند.</p><button class="button button-outline" id="emptyRequest">ثبت درخواست تولید</button></div>
       <div class="load-more-wrap"><button class="button button-outline" id="showAllFactories">دیدن همهٔ ظرفیت‌ها <span>↓</span></button><span class="load-more-note">نمونه‌ها برای آشنایی با شکل بازار نمایش داده شده‌اند.</span></div>
     </section>
+    <section class="capacity-windows section-shell" id="capacityWindows"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> ظرفیت زمان‌بندی‌شده · نمونه</div><h2>ظرفیت آزاد، به محصول و بازه وصل است.</h2><p>این بازه‌ها فقط نمونه‌اند؛ برای تصمیم واقعی باید کارخانه، مواد، کیفیت و زمان دوباره تأیید شوند.</p></div><button class="button button-outline" type="button" data-trade-action="listCapacity">ثبت بازهٔ ظرفیت</button></div><div id="capacityWindowGrid" class="trade-card-grid" aria-live="polite"></div></section>
 
     <section class="buyer-market section-shell" id="buyerMarket">
       <div class="section-heading buyer-heading">
@@ -104,16 +107,19 @@
       <div class="request-grid" id="requestGrid"></div>
     </section>
 
-    <section class="how-section" id="how">
+    <section class="split-order section-shell" id="orderTracking"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> پیگیری درخواست مادر · نمونه</div><h2>تأمین‌شده و باقی‌مانده را جدا ببینید.</h2><p>سناریوی CH30 برای نیاز ۳۰٬۰۰۰ عددی؛ هر منبع، موعد و وضعیت مستقل دارد.</p></div><span class="parent-reference">درخواست مادر <b id="parentRequestRef">REQ-CH30-0001</b></span></div><div id="splitOrderTracker" class="split-order-content" aria-live="polite"></div></section>
+
+    <section class="how-section" id="guide">
       <div class="section-shell how-inner"><div class="how-intro"><div class="eyebrow"><span class="eyebrow-line"></span> همکاری شفاف‌تر</div><h2>از ظرفیت خالی<br />تا محصول آماده.</h2><p>مسیر ساده است؛ تصمیم نهایی همیشه بین خریدار و تولیدکننده گرفته می‌شود.</p><button class="text-link" id="howCta">شروع با یک درخواست <span>←</span></button></div>
         <div class="steps"><article class="step"><span class="step-num">۰۱</span><div><h3>نیاز را تعریف کنید</h3><p>محصول، تیراژ، زمان تحویل و الزامات خود را بنویسید.</p></div><span class="step-mark">↙</span></article><article class="step"><span class="step-num">۰۲</span><div><h3>تولیدکننده را انتخاب کنید</h3><p>ظرفیت و امکانات را مقایسه کنید؛ یا منتظر پیشنهاد کارخانه‌ها بمانید.</p></div><span class="step-mark">↙</span></article><article class="step"><span class="step-num">۰۳</span><div><h3>جزئیات را نهایی کنید</h3><p>گفتگو، نمونه‌سازی و توافق تجاری با طرفین انجام می‌شود.</p></div><span class="step-mark">↙</span></article></div>
       </div>
     </section>
 
     <section class="supplier-cta section-shell"><div class="supplier-stamp"><span>هر ساعت<br />ظرفیت مهم است</span><i>↗</i></div><div><div class="eyebrow"><span class="eyebrow-line"></span> برای تولیدکنندگان</div><h2>خط تولیدتان آمادهٔ سفارش بعدی است؟</h2><p>ظرفیت‌های آزاد، حداقل سفارش و توانمندی کارخانه را در یک نمایهٔ روشن معرفی کنید.</p></div><button class="button button-dark" id="supplierJoin">معرفی ظرفیت کارخانه <span>←</span></button></section>
+    <section class="about-support section-shell" id="about"><div class="about-copy"><div class="eyebrow"><span class="eyebrow-line"></span> دربارهٔ بازارگاه</div><h2>ظرفیت خالی نباید فرصت را از بین ببرد.</h2><p>ایدهٔ این بازارگاه از تجربهٔ علیرضا حسنعلی در صنعت تجهیزات پزشکی ایران شکل گرفت. گاهی کالایی در انبار یک شرکت می‌ماند و شرکت دیگری برای همان کالا دنبال تأمین‌کننده می‌گردد. گاهی هم کارخانه خط آزاد دارد و بنگاه دیگری برای ساخت همان محصول به فکر خرید دستگاه می‌افتد. جورچین کمک می‌کند خریدار، موجودی قابل تحویل و ظرفیت قابل سفارش را در یک جا پیدا کند.</p><p class="prototype-note">پیش‌نمایش محصول مستقل از آبادیس مد است؛ هیچ آگهی، ظرفیت، هویت سازمان یا تراکنشی واقعی نیست.</p></div><div class="help-panel" id="support"><div class="eyebrow"><span class="eyebrow-line"></span> راهنما و پشتیبانی</div><h3>برای خرید، عرضه یا پیگیری مغایرت</h3><div class="help-actions"><button type="button" data-trade-action="guideBuyer">راهنمای خریدار</button><button type="button" data-trade-action="guideSeller">راهنمای فروشنده و کارخانه</button><button type="button" data-trade-action="reportMismatch">گزارش مغایرت نمونه</button><button type="button" data-trade-action="orgJoin">پیش‌نمایش عضویت سازمانی</button></div><p>در نسخهٔ واقعی، مشخصات سازمانی، هویت رابط و اختیار امضا باید راستی‌آزمایی شوند. این نسخه اطلاعات واقعی را دریافت یا ارسال نمی‌کند.</p></div></section>
 
   </main>
-  <footer class="site-footer"><a class="brand footer-brand" href="#top"><img class="brand-logo" src="/images/joorchin.webp" alt="" aria-hidden="true" /><span class="brand-word">جورچین<span class="brand-latin">JOORCHIN</span></span></a><span class="footer-note">وقتی ظرفیت خالی می‌ماند، فرصت هم از دست می‌رود.</span><span class="footer-copy">© ۱۴۰۵ ـ مفهوم اولیهٔ بازار تولید</span></footer>
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><img class="brand-logo" src="/images/joorchin.webp" alt="" aria-hidden="true" /><span class="brand-word"><span data-brand-name>جورچین</span><span class="brand-latin" data-brand-latin>JOORCHIN</span></span></a><span class="footer-note">وقتی ظرفیت خالی می‌ماند، فرصت هم از دست می‌رود.</span><nav class="footer-legal"><button type="button" data-trade-action="terms">شرایط استفاده</button><button type="button" data-trade-action="privacy">محرمانگی</button><a href="#support">پشتیبانی</a></nav><span class="footer-copy">© ۱۴۰۵ ـ مفهوم اولیهٔ بازار تولید</span></footer>
 
   <section class="dashboard-app hidden" id="dashboardApp" aria-label="داشبورد جورچین">
     <header class="dash-topbar"><a class="dash-brand" href="#top" aria-label="بازگشت به جورچین"><img src="/images/joorchin.webp" alt="" /><span>جورچین<small>JOORCHIN WORKSPACE</small></span></a><div class="dash-top-actions"><button class="theme-toggle" id="dashThemeToggle" type="button" aria-label="تغییر حالت رنگ" aria-pressed="false"><svg class="theme-icon theme-icon-day" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.3"/><path d="M12 2.5v2M12 19.5v2M4.7 4.7l1.4 1.4m11.8 11.8 1.4 1.4M2.5 12h2m15 0h2M4.7 19.3l1.4-1.4M17.9 6.1l1.4-1.4"/></svg><svg class="theme-icon theme-icon-night" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 15.1A8.2 8.2 0 0 1 8.9 4.5 8.3 8.3 0 1 0 19.5 15.1Z"/><path d="M16.8 4.2v3.2M15.2 5.8h3.2"/></svg></button><span class="dash-user-chip" id="dashUserChip"></span><button class="button button-outline button-small" id="dashboardLogout" type="button">خروج از پنل</button></div></header>
@@ -124,5 +130,6 @@
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
   <script type="module" src="/app.js"></script>
   <script type="module" src="/dashboard.js"></script>
+  <script type="module" src="/trade-flows.js"></script>
 </body>
 </html>
