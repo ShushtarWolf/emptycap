@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#F4F7FB">
-  <meta name="description" content="پیش‌نمایش نمایشی بازارگاه خرید سازمانی تجهیزات پزشکی. داده‌ها نمونه‌اند و سفارشی ثبت نمی‌شود.">
+  <meta name="description" content="پیش‌نمایش نمایشی بازارگاه خرید سازمانی، ادغام‌شده با بازار موجودی آماده و ظرفیت تولید. داده‌ها نمونه‌اند و سفارشی ثبت نمی‌شود.">
   <meta property="og:title" content="Project Genesis">
   <meta property="og:image" content="./og.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -15,26 +15,39 @@
   <title>Project Genesis | بازارگاه خرید سازمانی</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="merge.css">
 </head>
 <body>
-  <div class="prototype-bar">نسخهٔ نمایشی Project Genesis — نام کاری است و هنوز تأیید نشده. همهٔ اعداد، سازمان‌ها و تعاملات نمونه‌اند و سفارشی واقعی ثبت نمی‌شود.</div>
+  <div class="prototype-bar">نسخهٔ نمایشی Project Genesis — نام کاری است و هنوز تأیید نشده. بازار قبلی موجودی آماده و ظرفیت تولید در همین صفحه ادغام شده است. همهٔ اعداد، سازمان‌ها و تعاملات نمونه‌اند و سفارشی واقعی ثبت نمی‌شود.</div>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Project Genesis، صفحهٔ اصلی">
       <span class="brand-mark">G</span>
-      <span class="brand-word">Project Genesis<small>WORKING TITLE</small></span>
+      <span class="brand-word"><span data-brand-name>Project Genesis</span><small data-brand-latin>WORKING TITLE</small></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="ناوبری اصلی">
       <a class="nav-link" href="#procurement">خرید مستقیم</a>
+      <a class="nav-link" href="#readyMarket">موجودی آماده</a>
       <a class="nav-link" href="#surplus">موجودی مازاد</a>
       <a class="nav-link" href="#capacity">ظرفیت تولید</a>
+      <a class="nav-link" href="#marketplace">تولیدکنندگان</a>
+      <a class="nav-link" href="#orderTracking">پیگیری سفارش</a>
       <a class="nav-link" href="#guide">راهنما</a>
-      <button class="nav-link" type="button" data-open="login">ورود به داشبورد</button>
+      <a class="nav-link" href="#about">درباره</a>
+      <button class="nav-link nav-extra" type="button" data-open="login">ورود به داشبورد</button>
+      <button class="nav-link nav-extra" type="button" data-open="offer">ثبت عرضه</button>
+      <button class="nav-link nav-extra" type="button" data-open="rfq">ثبت نیاز</button>
     </nav>
     <div class="header-actions">
+      <select id="brandSwitch" aria-label="نام نمایشی نمونه">
+        <option value="genesis">Project Genesis</option>
+        <option value="joorchin">جورچین</option>
+        <option value="mianbar">میان‌بر</option>
+      </select>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="تغییر حالت رنگ">◐</button>
       <button class="button button-outline button-small" type="button" data-open="login">ورود سازمانی</button>
-      <button class="button button-dark button-small" type="button" data-open="rfq">ثبت نیاز بیمارستان</button>
+      <button class="button button-outline button-small" type="button" data-open="offer">ثبت عرضه</button>
+      <button class="button button-dark button-small" type="button" data-open="rfq">ثبت نیاز</button>
       <button class="mobile-menu" id="mobileMenu" type="button" aria-label="باز کردن منو" aria-controls="mainNav" aria-expanded="false">☰</button>
     </div>
   </header>
@@ -42,34 +55,38 @@
   <main id="top">
     <section class="hero">
       <div>
-        <div class="eyebrow"><i></i> فاز نخست · خرید تکراری بیمارستان از موجودی معتبر</div>
+        <div class="eyebrow"><i></i> فاز نخست · خرید تکراری بیمارستان، به‌همراه موجودی آماده و ظرفیت ساخت</div>
         <h1>خرید مستقیم بیمارستان،<br>از <em>موجودی قابل ردیابی</em>.</h1>
-        <p class="lede">اولویت این پیش‌نمایش، تأمین مصرفی‌های پزشکی از موجودی تولیدکننده و انبار تأییدشده است. فروش موجودی مازاد و تطبیق ظرفیت ساخت در مرحلهٔ بعد می‌آیند. هوش مصنوعی فقط پیشنهاد می‌دهد؛ تصمیم با انسان است.</p>
+        <p class="lede">اولویت این پیش‌نمایش تأمین مصرفی‌های پزشکی از موجودی تولیدکننده و انبار تأییدشده است. موجودی آماده، فروش مازاد و تطبیق ظرفیت ساخت در همین بازار آمده‌اند. هوش مصنوعی فقط پیشنهاد می‌دهد؛ تصمیم با انسان است.</p>
         <form class="search-box" id="searchForm">
-          <input id="marketSearch" type="search" value="سرنگ استریل ۱۰ میلی‌لیتر" placeholder="نام کالا، مشخصات یا سری ساخت" aria-label="جستجوی کالا">
+          <input id="marketSearch" type="search" value="ساکشن‌تیوب CH30" placeholder="نام کالا، مشخصات یا سری ساخت" aria-label="جستجوی کالا">
           <button type="submit">جستجو</button>
         </form>
         <div class="hero-actions">
           <a class="button button-dark" href="#procurement">مشاهدهٔ موجودی خرید مستقیم</a>
+          <a class="button button-outline" href="#readyMarket">موجودی آماده</a>
           <button class="button button-outline" type="button" data-action="startJourney">شروع مسیر نمونهٔ خرید</button>
+          <button class="button button-outline" type="button" data-action="startSplit">سناریوی ۳۰٬۰۰۰ عددی CH30</button>
         </div>
         <p class="sample">اطلاعات تماس تا تأیید سفارش در این نمونه پنهان می‌ماند. آبادیس مد فقط شریک صنعتی پیشنهادی است و دسترسی ترجیحی به دادهٔ رقبا ندارد.</p>
       </div>
       <aside class="hero-panel">
-        <h2>سه مسیر تأمین، با اولویت مشخص</h2>
+        <img class="hero-photo" src="images/hero.webp" alt="کارگاهی روشن با تجهیزات تولید؛ تصویر نمونه است">
+        <h2>مسیرهای تأمین در یک بازار</h2>
         <p class="lede">هر مسیر کارت، فیلتر و اقدام جدا دارد. هیچ مسیری جایگزین تأیید مجوز، بچ و انقضا نمی‌شود.</p>
         <div class="lane">
           <button type="button" data-scroll="procurement"><b>۱ · خرید مستقیم بیمارستان</b><small>موجودی آمادهٔ تولیدکننده برای خرید تکراری</small></button>
+          <button type="button" data-scroll="readyMarket"><b>موجودی آمادهٔ بازار قبلی</b><small>قیمت قطعی یا حراج محرمانه، با سری ساخت</small></button>
           <button type="button" data-scroll="surplus"><b>۲ · فروش موجودی مازاد انبار</b><small>سری ساخت، انقضا و شرایط نگهداری</small></button>
-          <button type="button" data-scroll="capacity"><b>۳ · تطبیق ظرفیت تولید</b><small>پس از پایدار شدن خرید مستقیم</small></button>
+          <button type="button" data-scroll="capacity"><b>۳ · تطبیق ظرفیت تولید</b><small>پنجرهٔ زمانی، حداقل سفارش و استعلام ساخت</small></button>
         </div>
       </aside>
     </section>
 
     <section class="metrics" aria-label="نمای کلی نمونه">
-      <div class="metric"><b>۰۳</b><span>پیشنهاد نمونه برای سرنگ ۱۰ میلی‌لیتر</span></div>
-      <div class="metric"><b>۰۴</b><span>سری ساخت قابل بررسی</span></div>
-      <div class="metric"><b>۰۳</b><span>بازهٔ ظرفیت تولید نمونه</span></div>
+      <div class="metric"><b>۰۵</b><span>پیشنهاد خرید مستقیم نمونه</span></div>
+      <div class="metric"><b>۰۳</b><span>آگهی موجودی آماده</span></div>
+      <div class="metric"><b>۰۶</b><span>پنجرهٔ ظرفیت تولید</span></div>
       <div class="metric"><b>نمایشی</b><span>بدون پرداخت، قرارداد یا اتصال ERP واقعی</span></div>
     </section>
 
@@ -100,6 +117,35 @@
       <div class="card-grid" id="offerGrid"></div>
     </section>
 
+    <section class="section" id="readyMarket">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><i></i> موجودی آماده · بازار قبلی</div>
+          <h2>برای نیاز فوری، کالای قابل تحویل پیدا کنید.</h2>
+          <p>قیمت واحد، حداقل خرید، سری ساخت و موعد هر آگهی را پیش از درخواست بررسی کنید.</p>
+        </div>
+        <button class="button button-outline" type="button" data-action="listStock">ثبت محمولهٔ آماده</button>
+      </div>
+      <details class="filter-panel" id="readyFilterPanel" open>
+        <summary>فیلتر موجودی آماده · <span id="readyFilterState">همهٔ آگهی‌ها</span></summary>
+        <div class="filters" id="readyFilterControls">
+          <label>صنعت<select id="readyIndustryFilter"><option value="all">همهٔ صنایع</option><option value="medical">تجهیزات پزشکی</option><option value="polymer">بسته‌بندی پلیمری</option></select></label>
+          <label>گروه محصول<select id="readyCategoryFilter"><option value="all">همهٔ گروه‌ها</option><option value="medical-consumable">مصرفی پزشکی</option><option value="medical-packaging">بسته‌بندی پزشکی</option><option value="polymer-packaging">بسته‌بندی پلیمری</option></select></label>
+          <label>مدل<select id="readyModelFilter"><option value="all">همهٔ مدل‌ها</option><option value="CH30">CH30</option><option value="PP-250">PP-250</option></select></label>
+          <label>استان<select id="readyProvinceFilter"><option value="all">همهٔ استان‌ها</option><option value="tehran">تهران</option><option value="alborz">البرز</option><option value="qazvin">قزوین</option></select></label>
+          <label>حداقل موجودی<select id="readyQuantityFilter"><option value="all">هر مقداری</option><option value="1000">۱٬۰۰۰ عدد و بیشتر</option><option value="5000">۵٬۰۰۰ عدد و بیشتر</option><option value="10000">۱۰٬۰۰۰ عدد و بیشتر</option></select></label>
+          <label>ماندگاری باقیمانده<select id="readyShelfLifeFilter"><option value="all">همهٔ موارد</option><option value="6">حداقل ۶ ماه</option><option value="12">حداقل ۱۲ ماه</option><option value="none">بدون تاریخ انقضا</option></select></label>
+          <label>روش فروش<select id="readyMethodFilter"><option value="all">هر دو روش فروش</option><option value="fixed">قیمت قطعی</option><option value="auction">حراج محرمانه</option></select></label>
+          <button class="button button-outline button-small" id="clearReadyFilters" type="button">پاک‌کردن فیلترها</button>
+        </div>
+      </details>
+      <div id="readyListingGrid" class="card-grid" aria-live="polite"></div>
+      <div class="split-callout">
+        <div><b>سناریوی نمونهٔ خرید ترکیبی</b><p>نیاز ۳۰٬۰۰۰ عدد CH30: ۱۰٬۰۰۰ عدد موجودی آماده + استعلام ساخت برای ۲۰٬۰۰۰ عدد باقی‌مانده.</p></div>
+        <button class="button button-dark" type="button" data-action="startSplit">شروع سناریوی CH30</button>
+      </div>
+    </section>
+
     <section class="section band" id="surplus">
       <div class="section-head">
         <div>
@@ -111,26 +157,83 @@
       <div class="card-grid" id="surplusGrid"></div>
     </section>
 
+    <section class="section" id="inventory">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><i></i> کالای در انبار · فهرست بازار قبلی</div>
+          <h2>موجودی آمادهٔ عرضه</h2>
+          <p>برای سفارش‌های فوری، موجودی آمادهٔ عرضه را بررسی کنید و درخواست خرید بفرستید. قیمت این چهار آگهی نیازمند استعلام از فروشنده است.</p>
+        </div>
+      </div>
+      <div class="card-grid" id="inventoryGrid"></div>
+      <p class="sample">این فهرست فقط برای نمایش تجربهٔ خرید است؛ موجودی، قیمت، مجوزها و وضعیت انطباق باید پیش از هر معامله راستی‌آزمایی شوند.</p>
+    </section>
+
+    <section class="section" id="marketplace">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><i></i> تولیدکنندگان · بازار قبلی</div>
+          <h2>کارخانه را بر پایهٔ توان تولید انتخاب کنید.</h2>
+          <p>صنعت و گروه محصول، مشخصات، حداقل سفارش، موعد و ظرفیت اعلام‌شده را مقایسه کنید.</p>
+        </div>
+      </div>
+      <div class="view-tabs" role="tablist" aria-label="انتخاب مسیر جستجو">
+        <button class="active" type="button" data-view="factories" role="tab" aria-selected="true">جستجوی تولیدکننده</button>
+        <button type="button" data-view="requests" role="tab" aria-selected="false">درخواست‌های باز</button>
+      </div>
+      <div id="factoryPane">
+        <div class="filters">
+          <input id="factorySearch" type="search" placeholder="نام، محصول یا فرایند تولید..." aria-label="جستجوی کارخانه">
+          <select id="industryFilter" aria-label="فیلتر گروه محصول پزشکی"><option value="all">همهٔ گروه‌های پزشکی</option><option value="pharma">بسته‌بندی دارویی</option><option value="polymer">قطعات پلیمری پزشکی</option><option value="metal">قطعات فلزی و ماشین‌کاری</option><option value="textile">منسوجات پزشکی</option></select>
+          <select id="locationFilter" aria-label="فیلتر موقعیت"><option value="all">همهٔ موقعیت‌ها</option><option value="تهران">تهران</option><option value="البرز">البرز</option><option value="قزوین">قزوین</option><option value="اصفهان">اصفهان</option></select>
+          <select id="minOrderFilter" aria-label="فیلتر حداقل سفارش"><option value="all">هر حداقل سفارشی</option><option value="small">تا ۱٬۰۰۰ واحد محصول</option><option value="medium">تا ۱۰٬۰۰۰ واحد محصول</option></select>
+          <button class="button button-outline button-small" id="clearFactoryFilters" type="button">پاک‌کردن فیلترها</button>
+        </div>
+        <p class="dash-note" id="factoryResultCount"></p>
+        <div class="card-grid" id="factoryGrid" aria-live="polite"></div>
+        <div class="hidden" id="emptyFactories"><p>ظرفیتی با این مشخصات پیدا نشد.</p><button class="button button-outline" type="button" data-open="productionRequest">ثبت درخواست تولید</button></div>
+      </div>
+      <div class="hidden" id="requestBoard">
+        <div class="section-head"><div><h2>درخواست‌هایی که منتظر ظرفیت مناسب‌اند.</h2><p>جزئیات را ببینید و برای همکاری، پیشنهاد نمونه بفرستید.</p></div><button class="button button-dark" type="button" data-open="productionRequest">ثبت درخواست جدید</button></div>
+        <div class="card-grid" id="openRequestGrid"></div>
+      </div>
+    </section>
+
     <section class="section" id="capacity">
       <div class="section-head">
         <div>
           <div class="eyebrow"><i></i> مسیر سوم · ظرفیت تولید</div>
-          <h2>ظرفیت آزاد، بعد از پایدار شدن خرید مستقیم</h2>
-          <p>بازهٔ زمانی، ظرفیت کل، رزرو و آزاد را ببینید. این مسیر هنوز اولویت عملیاتی اول نیست.</p>
+          <h2>ظرفیت آزاد، به محصول و بازه وصل است.</h2>
+          <p>بازهٔ زمانی، ظرفیت کل، رزرو و آزاد را ببینید. این مسیر هنوز اولویت عملیاتی اول نیست. پنجره‌های بازار قبلی هم در همین بخش آمده‌اند.</p>
         </div>
+        <button class="button button-outline" type="button" data-action="listCapacity">ثبت بازهٔ ظرفیت</button>
       </div>
       <div class="card-grid" id="capacityGrid"></div>
+      <div class="card-grid" id="capacityWindowGrid" style="margin-top:12px"></div>
     </section>
 
-    <section class="section" id="requests">
+    <section class="section band" id="buyerMarket">
       <div class="section-head">
         <div>
-          <div class="eyebrow"><i></i> نیاز بیمارستان‌ها · هویت محفوظ</div>
-          <h2>درخواست‌های باز برای تأمین‌کننده</h2>
-          <p>نام مرکز تا تأیید سفارش در این نمونه نمایش داده نمی‌شود.</p>
+          <div class="eyebrow"><i></i> نیازهای تولید · هویت محفوظ</div>
+          <h2>هر سفارش، یک فرصت برای کارخانه.</h2>
+          <p>خریداران محصول، تیراژ و زمان موردنیاز را به‌شکل کارت منتشر می‌کنند. درخواست‌های بیمارستان هم در همین بازار دیده می‌شود.</p>
         </div>
       </div>
-      <div class="card-grid" id="requestGrid"></div>
+      <div class="card-grid" id="buyerGrid"></div>
+      <div class="card-grid" id="requestGrid" style="margin-top:12px"></div>
+    </section>
+
+    <section class="section" id="orderTracking">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><i></i> پیگیری درخواست مادر · نمونه</div>
+          <h2>تأمین‌شده و باقی‌مانده را جدا ببینید.</h2>
+          <p>سناریوی CH30 برای نیاز ۳۰٬۰۰۰ عددی؛ هر منبع، موعد و وضعیت مستقل دارد. اقدام یک نقش در داشبورد نقش دیگر دیده می‌شود.</p>
+        </div>
+        <span class="sample">درخواست مادر BR-CH30-01</span>
+      </div>
+      <div id="splitOrderTracker" aria-live="polite"></div>
     </section>
 
     <section class="how" id="guide">
@@ -138,7 +241,7 @@
         <div>
           <div class="eyebrow"><i></i> گردش خرید سازمانی</div>
           <h2>از ثبت نیاز تا رسید انبار</h2>
-          <p>ثبت نیاز، استعلام، مقایسه، تأیید مسئول خرید، سفارش، تحویل و بررسی بچ. پلتفرم در شروع وجه را نگه نمی‌دارد.</p>
+          <p>ثبت نیاز، استعلام، مقایسه، تأیید مسئول خرید، سفارش، تحویل و بررسی بچ. پلتفرم در شروع وجه را نگه نمی‌دارد. تصمیم نهایی همیشه بین خریدار و تولیدکننده گرفته می‌شود.</p>
           <button class="button button-outline" type="button" data-action="startJourney">ورود به مسیر نمونه</button>
         </div>
         <div>
@@ -150,12 +253,51 @@
       </div>
     </section>
 
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="about-panel">
+          <div class="eyebrow"><i></i> دربارهٔ بازارگاه</div>
+          <h2>ظرفیت خالی نباید فرصت را از بین ببرد.</h2>
+          <p>ایدهٔ بازار قبلی از تجربهٔ صنعت تجهیزات پزشکی ایران شکل گرفت. گاهی کالایی در انبار یک شرکت می‌ماند و شرکت دیگری برای همان کالا دنبال تأمین‌کننده می‌گردد. گاهی هم کارخانه خط آزاد دارد و بنگاه دیگری برای ساخت همان محصول به فکر خرید دستگاه می‌افتد. این پیش‌نمایش همان مسیر موجودی قابل تحویل و ظرفیت قابل سفارش را کنار خرید مستقیم بیمارستان نگه می‌دارد.</p>
+          <p class="sample">پیش‌نمایش محصول مستقل از آبادیس مد است؛ هیچ آگهی، ظرفیت، هویت سازمان یا تراکنشی واقعی نیست. Project Genesis نام کاری است و هنوز تأیید نشده.</p>
+        </div>
+        <div class="about-panel" id="support">
+          <div class="eyebrow"><i></i> راهنما و پشتیبانی</div>
+          <h3>برای خرید، عرضه یا پیگیری مغایرت</h3>
+          <div class="actions">
+            <button class="button button-outline" type="button" data-action="guideBuyer">راهنمای خریدار</button>
+            <button class="button button-outline" type="button" data-action="guideSeller">راهنمای فروشنده و کارخانه</button>
+            <button class="button button-outline" type="button" data-action="reportMismatch">گزارش مغایرت نمونه</button>
+            <button class="button button-outline" type="button" data-action="orgJoin">پیش‌نمایش عضویت سازمانی</button>
+            <button class="button button-outline" type="button" data-action="supplierJoin">معرفی ظرفیت کارخانه</button>
+          </div>
+          <p>در نسخهٔ واقعی، مشخصات سازمانی، هویت رابط و اختیار امضا باید راستی‌آزمایی شوند. این نسخه اطلاعات واقعی را دریافت یا ارسال نمی‌کند.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dashboardConcepts">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow"><i></i> نمونه‌های اولیهٔ داشبورد · بازار قبلی</div>
+          <h2>هر نقش، نمای روشن خودش.</h2>
+          <p>ایده‌های اولیهٔ میز کار تولیدکننده، نبض بازار، مسیر سفارش و کنسول مدیر. داشبوردهای قابل کلیک پایین صفحه همان نقش‌ها را باز می‌کنند.</p>
+        </div>
+      </div>
+      <div class="concept-grid">
+        <article class="concept"><span class="sample">۰۱ / عملیات</span><h3>میز کارِ تولیدکننده</h3><p>نمای عملیاتی با اولویت ظرفیت آزاد، درخواست‌های منطبق و پیشنهادهای منتظر پاسخ.</p></article>
+        <article class="concept"><span class="sample">۰۲ / نبض بازار</span><h3>نبض بازار</h3><p>نمای تحلیلی برای دیدن روند سفارش‌ها، پاسخ‌گویی و تبدیل پیشنهاد به همکاری.</p></article>
+        <article class="concept"><span class="sample">۰۳ / مسیر سفارش</span><h3>مسیر سفارش</h3><p>نمای پیگیری مرحله‌به‌مرحله از گفت‌وگو و نمونه تا تولید، کنترل کیفیت و تحویل.</p></article>
+        <article class="concept"><span class="sample">۰۴ / مدیر پلتفرم</span><h3>کنسول مدیر پلتفرم</h3><p>نمای جداگانه برای احراز کارخانه‌ها، رسیدگی به گزارش‌ها، سفارش‌ها و سلامت بازار.</p></article>
+      </div>
+    </section>
+
     <section class="section" id="roles">
       <div class="section-head">
         <div>
           <div class="eyebrow"><i></i> داشبورد نقش‌ها · ورود نمایشی</div>
-          <h2>هر نقش، صف کار خودش را می‌بیند</h2>
-          <p>ورود واقعی وجود ندارد. نقش را انتخاب کنید تا داشبورد همان نقش باز شود.</p>
+          <h2>هر نقش، یک داشبورد</h2>
+          <p>خریدار و بیمارستان یک داشبورد دارند. کارخانه و تأمین‌کننده هم یک داشبورد دارند. هماهنگی سفارش و لجستیک در یک میز ادغام شده است.</p>
         </div>
       </div>
       <div class="card-grid" id="roleGrid"></div>
@@ -165,7 +307,11 @@
   <footer class="site-footer">
     <span>Project Genesis · نام کاری · پیش‌نمایش مستقل</span>
     <span>آبادیس مد شریک صنعتی پیشنهادی است، نه مالک برند یا داده.</span>
-    <button class="button button-outline button-small" type="button" data-open="privacy">محرمانگی نمونه</button>
+    <div class="footer-actions">
+      <button class="button button-outline button-small" type="button" data-action="terms">شرایط استفاده</button>
+      <button class="button button-outline button-small" type="button" data-open="privacy">محرمانگی نمونه</button>
+      <a class="button button-outline button-small" href="#support">پشتیبانی</a>
+    </div>
   </footer>
 
   <section class="dashboard hidden" id="dashboard" aria-label="داشبورد نقش">
